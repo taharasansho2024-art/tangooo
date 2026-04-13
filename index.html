@@ -2235,6 +2235,7 @@ function speakWord(word) {
     return;
   }
   listenCount++;
+  // 呼ばれた時点の単語をここで確定させる（setTimeout内でcurWordが変わっても影響しない）
   const target = word || (curWord && curWord.en);
   if (!target) return;
 
@@ -2242,8 +2243,16 @@ function speakWord(word) {
   if (lb) lb.classList.add('speaking');
 
   // cancel()直後にspeak()するとブラウザによって無音になるため少し待つ
+  // targetをsetTimeout外で確定済みなので問題切替後に押されても正しい単語を読む
   window.speechSynthesis.cancel();
   setTimeout(() => {
+    // 念のため：読み上げ開始前にまだ同じ問題か確認する
+    const current = (curWord && curWord.en);
+    if (current && current !== target) {
+      // 問題が切り替わっていたらキャンセル
+      if (lb) lb.classList.remove('speaking');
+      return;
+    }
     const utt   = new SpeechSynthesisUtterance(target);
     utt.lang    = 'en-US';
     utt.rate    = 0.85;
