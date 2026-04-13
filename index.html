@@ -1,0 +1,2675 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>たんごスター ⭐</title>
+<script>
+// ============================================================
+//  たんごスター — 単語データ（全レベル・クリーニング済）
+//  Level 1: 中1前半  Level 2: 中1後半
+//  Level 3: 中2前半  Level 4: 中2後半
+//  Level 5: 中3前半  Level 6: 中3後半
+// ============================================================
+
+const WORDS = [
+
+// ── Level 1: 中1前半 ──
+  {en:"boy",ja:"男の子",level:1},
+  {en:"girl",ja:"女の子",level:1},
+  {en:"man",ja:"男性",level:1},
+  {en:"woman",ja:"女性",level:1},
+  {en:"child",ja:"子ども",level:1},
+  {en:"baby",ja:"赤ちゃん",level:1},
+  {en:"student",ja:"生徒",level:1},
+  {en:"teacher",ja:"先生",level:1},
+  {en:"father",ja:"父",level:1},
+  {en:"mother",ja:"母",level:1},
+  {en:"brother",ja:"兄・弟",level:1},
+  {en:"sister",ja:"姉・妹",level:1},
+  {en:"son",ja:"息子",level:1},
+  {en:"daughter",ja:"娘",level:1},
+  {en:"grandfather",ja:"祖父",level:1},
+  {en:"grandmother",ja:"祖母",level:1},
+  {en:"uncle",ja:"おじ",level:1},
+  {en:"aunt",ja:"おば",level:1},
+  {en:"cousin",ja:"いとこ",level:1},
+  {en:"friend",ja:"友達",level:1},
+  {en:"head",ja:"頭",level:1},
+  {en:"face",ja:"顔",level:1},
+  {en:"eye",ja:"目",level:1},
+  {en:"ear",ja:"耳",level:1},
+  {en:"nose",ja:"鼻",level:1},
+  {en:"mouth",ja:"口",level:1},
+  {en:"hand",ja:"手",level:1},
+  {en:"arm",ja:"腕",level:1},
+  {en:"leg",ja:"脚",level:1},
+  {en:"foot",ja:"足（先）",level:1},
+  {en:"back",ja:"背中",level:1},
+  {en:"heart",ja:"心臓・心",level:1},
+  {en:"body",ja:"体",level:1},
+  {en:"hair",ja:"髪",level:1},
+  {en:"tooth",ja:"歯",level:1},
+  {en:"finger",ja:"指",level:1},
+  {en:"shoulder",ja:"肩",level:1},
+  {en:"knee",ja:"ひざ",level:1},
+  {en:"neck",ja:"首",level:1},
+  {en:"stomach",ja:"胃・お腹",level:1},
+  {en:"food",ja:"食べ物",level:1},
+  {en:"meal",ja:"食事",level:1},
+  {en:"breakfast",ja:"朝食",level:1},
+  {en:"lunch",ja:"昼食",level:1},
+  {en:"dinner",ja:"夕食",level:1},
+  {en:"rice",ja:"ご飯・米",level:1},
+  {en:"bread",ja:"パン",level:1},
+  {en:"egg",ja:"卵",level:1},
+  {en:"meat",ja:"肉",level:1},
+  {en:"fish",ja:"魚",level:1},
+  {en:"vegetable",ja:"野菜",level:1},
+  {en:"fruit",ja:"果物",level:1},
+  {en:"apple",ja:"りんご",level:1},
+  {en:"orange",ja:"オレンジ",level:1},
+  {en:"banana",ja:"バナナ",level:1},
+  {en:"cake",ja:"ケーキ",level:1},
+  {en:"cookie",ja:"クッキー",level:1},
+  {en:"soup",ja:"スープ",level:1},
+  {en:"salad",ja:"サラダ",level:1},
+  {en:"pizza",ja:"ピザ",level:1},
+  {en:"water",ja:"水",level:1},
+  {en:"milk",ja:"牛乳",level:1},
+  {en:"juice",ja:"ジュース",level:1},
+  {en:"tea",ja:"お茶",level:1},
+  {en:"coffee",ja:"コーヒー",level:1},
+  {en:"school",ja:"学校",level:1},
+  {en:"house",ja:"家",level:1},
+  {en:"home",ja:"家・故郷",level:1},
+  {en:"room",ja:"部屋",level:1},
+  {en:"park",ja:"公園",level:1},
+  {en:"shop",ja:"店",level:1},
+  {en:"store",ja:"店",level:1},
+  {en:"library",ja:"図書館",level:1},
+  {en:"hospital",ja:"病院",level:1},
+  {en:"station",ja:"駅",level:1},
+  {en:"airport",ja:"空港",level:1},
+  {en:"hotel",ja:"ホテル",level:1},
+  {en:"restaurant",ja:"レストラン",level:1},
+  {en:"church",ja:"教会",level:1},
+  {en:"museum",ja:"博物館",level:1},
+  {en:"zoo",ja:"動物園",level:1},
+  {en:"city",ja:"都市",level:1},
+  {en:"town",ja:"町",level:1},
+  {en:"country",ja:"国・田舎",level:1},
+  {en:"street",ja:"通り",level:1},
+  {en:"road",ja:"道路",level:1},
+  {en:"bridge",ja:"橋",level:1},
+  {en:"garden",ja:"庭・庭園",level:1},
+  {en:"yard",ja:"庭",level:1},
+  {en:"kitchen",ja:"台所",level:1},
+  {en:"sun",ja:"太陽",level:1},
+  {en:"moon",ja:"月",level:1},
+  {en:"star",ja:"星",level:1},
+  {en:"sky",ja:"空",level:1},
+  {en:"cloud",ja:"雲",level:1},
+  {en:"rain",ja:"雨",level:1},
+  {en:"snow",ja:"雪",level:1},
+  {en:"wind",ja:"風",level:1},
+  {en:"fire",ja:"火",level:1},
+  {en:"sea",ja:"海",level:1},
+  {en:"river",ja:"川",level:1},
+  {en:"lake",ja:"湖",level:1},
+  {en:"mountain",ja:"山",level:1},
+  {en:"flower",ja:"花",level:1},
+  {en:"tree",ja:"木",level:1},
+  {en:"grass",ja:"草",level:1},
+  {en:"stone",ja:"石",level:1},
+  {en:"earth",ja:"地球・土",level:1},
+  {en:"forest",ja:"森",level:1},
+  {en:"dog",ja:"犬",level:1},
+  {en:"cat",ja:"猫",level:1},
+  {en:"bird",ja:"鳥",level:1},
+  {en:"rabbit",ja:"うさぎ",level:1},
+  {en:"horse",ja:"馬",level:1},
+  {en:"cow",ja:"牛",level:1},
+  {en:"pig",ja:"豚",level:1},
+  {en:"sheep",ja:"羊",level:1},
+  {en:"lion",ja:"ライオン",level:1},
+  {en:"tiger",ja:"トラ",level:1},
+  {en:"bear",ja:"クマ",level:1},
+  {en:"monkey",ja:"サル",level:1},
+  {en:"elephant",ja:"ゾウ",level:1},
+  {en:"panda",ja:"パンダ",level:1},
+  {en:"snake",ja:"ヘビ",level:1},
+  {en:"frog",ja:"カエル",level:1},
+  {en:"insect",ja:"昆虫",level:1},
+  {en:"butterfly",ja:"チョウ",level:1},
+  {en:"bee",ja:"ハチ",level:1},
+  {en:"book",ja:"本",level:1},
+  {en:"pen",ja:"ペン",level:1},
+  {en:"pencil",ja:"えんぴつ",level:1},
+  {en:"bag",ja:"カバン",level:1},
+  {en:"box",ja:"箱",level:1},
+  {en:"key",ja:"鍵",level:1},
+  {en:"clock",ja:"時計（壁）",level:1},
+  {en:"watch",ja:"（じっと）見る・腕時計",level:1},
+  {en:"phone",ja:"電話",level:1},
+  {en:"computer",ja:"コンピュータ",level:1},
+  {en:"desk",ja:"机",level:1},
+  {en:"chair",ja:"椅子",level:1},
+  {en:"table",ja:"テーブル",level:1},
+  {en:"door",ja:"ドア",level:1},
+  {en:"window",ja:"窓",level:1},
+  {en:"bed",ja:"ベッド",level:1},
+  {en:"ball",ja:"ボール",level:1},
+  {en:"paper",ja:"紙",level:1},
+  {en:"card",ja:"カード",level:1},
+  {en:"picture",ja:"絵・写真",level:1},
+  {en:"class",ja:"授業・クラス",level:1},
+  {en:"subject",ja:"科目",level:1},
+  {en:"English",ja:"英語",level:1},
+  {en:"Japanese",ja:"国語・日本語",level:1},
+  {en:"math",ja:"数学",level:1},
+  {en:"science",ja:"理科",level:1},
+  {en:"music",ja:"音楽",level:1},
+  {en:"art",ja:"美術",level:1},
+  {en:"sport",ja:"スポーツ",level:1},
+  {en:"club",ja:"部活",level:1},
+  {en:"test",ja:"テスト",level:1},
+  {en:"homework",ja:"宿題",level:1},
+  {en:"notebook",ja:"ノート",level:1},
+  {en:"question",ja:"質問",level:1},
+  {en:"answer",ja:"答え",level:1},
+  {en:"lesson",ja:"授業・レッスン",level:1},
+  {en:"grade",ja:"成績・学年",level:1},
+  {en:"classroom",ja:"教室",level:1},
+  {en:"gym",ja:"体育館",level:1},
+  {en:"field",ja:"運動場",level:1},
+  {en:"time",ja:"時間",level:1},
+  {en:"day",ja:"日・昼",level:1},
+  {en:"night",ja:"夜",level:1},
+  {en:"morning",ja:"朝",level:1},
+  {en:"afternoon",ja:"午後",level:1},
+  {en:"evening",ja:"夕方",level:1},
+  {en:"week",ja:"週",level:1},
+  {en:"month",ja:"月",level:1},
+  {en:"year",ja:"年",level:1},
+  {en:"today",ja:"今日",level:1},
+  {en:"tomorrow",ja:"明日",level:1},
+  {en:"yesterday",ja:"昨日",level:1},
+  {en:"spring",ja:"春",level:1},
+  {en:"summer",ja:"夏",level:1},
+  {en:"fall",ja:"秋",level:1},
+  {en:"winter",ja:"冬",level:1},
+  {en:"Monday",ja:"月曜日",level:1},
+  {en:"Tuesday",ja:"火曜日",level:1},
+  {en:"Wednesday",ja:"水曜日",level:1},
+  {en:"Thursday",ja:"木曜日",level:1},
+  {en:"Friday",ja:"金曜日",level:1},
+  {en:"Saturday",ja:"土曜日",level:1},
+  {en:"Sunday",ja:"日曜日",level:1},
+  {en:"January",ja:"1月",level:1},
+  {en:"February",ja:"2月",level:1},
+  {en:"March",ja:"3月",level:1},
+  {en:"April",ja:"4月",level:1},
+  {en:"May",ja:"5月",level:1},
+  {en:"June",ja:"6月",level:1},
+  {en:"July",ja:"7月",level:1},
+  {en:"August",ja:"8月",level:1},
+  {en:"September",ja:"9月",level:1},
+  {en:"October",ja:"10月",level:1},
+  {en:"November",ja:"11月",level:1},
+  {en:"December",ja:"12月",level:1},
+  {en:"be",ja:"〜である",level:1},
+  {en:"have",ja:"持っている",level:1},
+  {en:"do",ja:"する",level:1},
+  {en:"go",ja:"行く",level:1},
+  {en:"come",ja:"来る",level:1},
+  {en:"see",ja:"見える・会う",level:1},
+  {en:"look",ja:"見る",level:1},
+  {en:"hear",ja:"聞こえる",level:1},
+  {en:"listen",ja:"聴く",level:1},
+  {en:"say",ja:"言う",level:1},
+  {en:"speak",ja:"話す",level:1},
+  {en:"talk",ja:"話す・会話する",level:1},
+  {en:"tell",ja:"伝える・話す",level:1},
+  {en:"ask",ja:"尋ねる・頼む",level:1},
+  {en:"know",ja:"知っている",level:1},
+  {en:"think",ja:"思う・考える",level:1},
+  {en:"like",ja:"好き",level:1},
+  {en:"love",ja:"愛する・大好き",level:1},
+  {en:"want",ja:"欲しい",level:1},
+  {en:"need",ja:"必要とする",level:1},
+  {en:"use",ja:"使う",level:1},
+  {en:"make",ja:"作る",level:1},
+  {en:"get",ja:"得る・なる",level:1},
+  {en:"take",ja:"取る・連れていく",level:1},
+  {en:"give",ja:"あげる",level:1},
+  {en:"put",ja:"置く",level:1},
+  {en:"bring",ja:"持ってくる",level:1},
+  {en:"buy",ja:"買う",level:1},
+  {en:"eat",ja:"食べる",level:1},
+  {en:"drink",ja:"飲む",level:1},
+  {en:"sleep",ja:"眠る",level:1},
+  {en:"wake",ja:"目覚める",level:1},
+  {en:"run",ja:"走る",level:1},
+  {en:"walk",ja:"歩く",level:1},
+  {en:"jump",ja:"跳ぶ",level:1},
+  {en:"swim",ja:"泳ぐ",level:1},
+  {en:"play",ja:"遊ぶ・演奏する",level:1},
+  {en:"sing",ja:"歌う",level:1},
+  {en:"dance",ja:"踊る",level:1},
+  {en:"read",ja:"読む",level:1},
+  {en:"write",ja:"書く",level:1},
+  {en:"draw",ja:"描く",level:1},
+  {en:"study",ja:"勉強する",level:1},
+  {en:"learn",ja:"学ぶ",level:1},
+  {en:"teach",ja:"教える",level:1},
+  {en:"help",ja:"助ける",level:1},
+  {en:"call",ja:"呼ぶ・電話する",level:1},
+  {en:"open",ja:"開ける・開いている",level:1},
+  {en:"close",ja:"閉める・近い",level:1},
+  {en:"stand",ja:"立つ",level:1},
+  {en:"sit",ja:"座る",level:1},
+  {en:"wait",ja:"待つ",level:1},
+  {en:"stop",ja:"止まる",level:1},
+  {en:"start",ja:"始める",level:1},
+  {en:"finish",ja:"終える",level:1},
+  {en:"try",ja:"試みる",level:1},
+  {en:"live",ja:"住む・生きる",level:1},
+  {en:"work",ja:"働く",level:1},
+  {en:"cook",ja:"料理する",level:1},
+  {en:"clean",ja:"掃除する・清潔な",level:1},
+  {en:"wash",ja:"洗う",level:1},
+  {en:"visit",ja:"訪れる",level:1},
+  {en:"meet",ja:"会う",level:1},
+  {en:"good",ja:"良い",level:1},
+  {en:"bad",ja:"悪い",level:1},
+  {en:"big",ja:"大きい",level:1},
+  {en:"small",ja:"小さい",level:1},
+  {en:"large",ja:"大きい",level:1},
+  {en:"little",ja:"小さい・少ない",level:1},
+  {en:"long",ja:"長い",level:1},
+  {en:"short",ja:"短い・低い",level:1},
+  {en:"tall",ja:"背が高い",level:1},
+  {en:"high",ja:"高い",level:1},
+  {en:"low",ja:"低い",level:1},
+  {en:"fast",ja:"速い",level:1},
+  {en:"slow",ja:"遅い",level:1},
+  {en:"new",ja:"新しい",level:1},
+  {en:"old",ja:"古い・年をとった",level:1},
+  {en:"young",ja:"若い",level:1},
+  {en:"hot",ja:"熱い・暑い",level:1},
+  {en:"cold",ja:"冷たい・寒い",level:1},
+  {en:"warm",ja:"暖かい",level:1},
+  {en:"cool",ja:"涼しい・かっこいい",level:1},
+  {en:"hard",ja:"難しい・硬い",level:1},
+  {en:"easy",ja:"簡単な",level:1},
+  {en:"right",ja:"正しい・右",level:1},
+  {en:"wrong",ja:"間違っている",level:1},
+  {en:"true",ja:"本当の",level:1},
+  {en:"happy",ja:"幸せな",level:1},
+  {en:"sad",ja:"悲しい",level:1},
+  {en:"angry",ja:"怒った",level:1},
+  {en:"tired",ja:"疲れた",level:1},
+  {en:"sick",ja:"病気の",level:1},
+  {en:"hungry",ja:"空腹な",level:1},
+  {en:"busy",ja:"忙しい",level:1},
+  {en:"free",ja:"暇な・自由な",level:1},
+  {en:"ready",ja:"準備できた",level:1},
+  {en:"kind",ja:"親切な",level:1},
+  {en:"nice",ja:"素敵な",level:1},
+  {en:"beautiful",ja:"美しい",level:1},
+  {en:"pretty",ja:"かわいい",level:1},
+  {en:"funny",ja:"面白い・変な",level:1},
+  {en:"interesting",ja:"おもしろい",level:1},
+  {en:"important",ja:"重要な",level:1},
+  {en:"popular",ja:"人気のある",level:1},
+  {en:"famous",ja:"有名な",level:1},
+  {en:"strong",ja:"強い",level:1},
+  {en:"weak",ja:"弱い",level:1},
+  {en:"safe",ja:"安全な",level:1},
+  {en:"dirty",ja:"汚い",level:1},
+  {en:"dark",ja:"暗い",level:1},
+  {en:"bright",ja:"明るい",level:1},
+  {en:"heavy",ja:"重い",level:1},
+  {en:"light",ja:"軽い・明るい",level:1},
+  {en:"full",ja:"満杯の",level:1},
+  {en:"empty",ja:"空の",level:1},
+  {en:"far",ja:"遠い",level:1},
+  {en:"near",ja:"近い",level:1},
+  {en:"same",ja:"同じ",level:1},
+  {en:"different",ja:"異なる",level:1},
+  {en:"very",ja:"とても",level:1},
+  {en:"really",ja:"本当に",level:1},
+  {en:"also",ja:"〜も",level:1},
+  {en:"too",ja:"〜も・すぎる",level:1},
+  {en:"well",ja:"上手に",level:1},
+  {en:"here",ja:"ここ",level:1},
+  {en:"there",ja:"そこ・あそこ",level:1},
+  {en:"now",ja:"今",level:1},
+  {en:"then",ja:"その時・それから",level:1},
+  {en:"always",ja:"いつも",level:1},
+  {en:"often",ja:"よく・しばしば",level:1},
+  {en:"sometimes",ja:"時々",level:1},
+  {en:"never",ja:"決して〜ない",level:1},
+  {en:"just",ja:"ちょうど・ただ",level:1},
+  {en:"still",ja:"まだ",level:1},
+  {en:"again",ja:"また・再び",level:1},
+  {en:"already",ja:"すでに",level:1},
+  {en:"soon",ja:"もうすぐ",level:1},
+  {en:"late",ja:"遅い・遅れた",level:1},
+  {en:"early",ja:"早い・早く",level:1},
+  {en:"together",ja:"一緒に",level:1},
+  {en:"alone",ja:"一人で",level:1},
+  {en:"maybe",ja:"たぶん",level:1},
+  {en:"please",ja:"どうぞ",level:1},
+  {en:"sure",ja:"確かな・もちろん",level:1},
+
+// ── Level 2: 中1後半 ──
+  {en:"sleep",ja:"睡眠",level:2},
+  {en:"cold",ja:"風邪",level:2},
+  {en:"life",ja:"生活・人生",level:2},
+  {en:"way",ja:"方法・道",level:2},
+  {en:"thing",ja:"もの・こと",level:2},
+  {en:"place",ja:"場所",level:2},
+  {en:"part",ja:"部分",level:2},
+  {en:"number",ja:"数・番号",level:2},
+  {en:"point",ja:"点・要点・得点",level:2},
+  {en:"side",ja:"側",level:2},
+  {en:"turn",ja:"曲がる・変わる・順番",level:2},
+  {en:"case",ja:"場合・事例",level:2},
+  {en:"idea",ja:"考え・アイデア",level:2},
+  {en:"story",ja:"物語・話",level:2},
+  {en:"news",ja:"ニュース",level:2},
+  {en:"word",ja:"言葉・単語",level:2},
+  {en:"name",ja:"名前",level:2},
+  {en:"job",ja:"仕事",level:2},
+  {en:"money",ja:"お金",level:2},
+  {en:"price",ja:"値段",level:2},
+  {en:"color",ja:"色",level:2},
+  {en:"size",ja:"大きさ",level:2},
+  {en:"age",ja:"年齢",level:2},
+  {en:"address",ja:"住所",level:2},
+  {en:"letter",ja:"手紙・文字",level:2},
+  {en:"message",ja:"メッセージ",level:2},
+  {en:"plan",ja:"計画",level:2},
+  {en:"car",ja:"車",level:2},
+  {en:"bus",ja:"バス",level:2},
+  {en:"train",ja:"電車",level:2},
+  {en:"bike",ja:"自転車",level:2},
+  {en:"trip",ja:"旅行",level:2},
+  {en:"travel",ja:"旅",level:2},
+  {en:"ticket",ja:"チケット",level:2},
+  {en:"map",ja:"地図",level:2},
+  {en:"camera",ja:"カメラ",level:2},
+  {en:"passport",ja:"パスポート",level:2},
+  {en:"seat",ja:"席・座席",level:2},
+  {en:"platform",ja:"ホーム・舞台",level:2},
+  {en:"corner",ja:"角・コーナー",level:2},
+  {en:"direction",ja:"方向",level:2},
+  {en:"distance",ja:"距離",level:2},
+  {en:"sign",ja:"看板・標識",level:2},
+  {en:"traffic",ja:"交通",level:2},
+  {en:"game",ja:"試合・ゲーム",level:2},
+  {en:"team",ja:"チーム",level:2},
+  {en:"player",ja:"選手",level:2},
+  {en:"practice",ja:"練習",level:2},
+  {en:"score",ja:"得点",level:2},
+  {en:"match",ja:"試合",level:2},
+  {en:"race",ja:"レース",level:2},
+  {en:"hobby",ja:"趣味",level:2},
+  {en:"movie",ja:"映画",level:2},
+  {en:"song",ja:"歌",level:2},
+  {en:"show",ja:"見せる・番組・ショー",level:2},
+  {en:"concert",ja:"コンサート",level:2},
+  {en:"festival",ja:"祭り",level:2},
+  {en:"party",ja:"パーティー",level:2},
+  {en:"event",ja:"イベント",level:2},
+  {en:"contest",ja:"コンテスト",level:2},
+  {en:"prize",ja:"賞",level:2},
+  {en:"fan",ja:"ファン",level:2},
+  {en:"world",ja:"世界",level:2},
+  {en:"people",ja:"人々",level:2},
+  {en:"culture",ja:"文化",level:2},
+  {en:"language",ja:"言語",level:2},
+  {en:"history",ja:"歴史",level:2},
+  {en:"tradition",ja:"伝統",level:2},
+  {en:"custom",ja:"習慣",level:2},
+  {en:"society",ja:"社会",level:2},
+  {en:"rule",ja:"ルール・規則",level:2},
+  {en:"law",ja:"法律",level:2},
+  {en:"war",ja:"戦争",level:2},
+  {en:"peace",ja:"平和",level:2},
+  {en:"government",ja:"政府",level:2},
+  {en:"capital",ja:"首都",level:2},
+  {en:"flag",ja:"旗",level:2},
+  {en:"nation",ja:"国家",level:2},
+  {en:"border",ja:"国境・境界",level:2},
+  {en:"population",ja:"人口",level:2},
+  {en:"health",ja:"健康",level:2},
+  {en:"doctor",ja:"医師",level:2},
+  {en:"nurse",ja:"看護師",level:2},
+  {en:"medicine",ja:"薬",level:2},
+  {en:"pain",ja:"痛み",level:2},
+  {en:"fever",ja:"熱",level:2},
+  {en:"diet",ja:"食事制限・ダイエット",level:2},
+  {en:"exercise",ja:"運動",level:2},
+  {en:"rest",ja:"休憩",level:2},
+  {en:"stress",ja:"ストレス",level:2},
+  {en:"energy",ja:"エネルギー",level:2},
+  {en:"weather",ja:"天気",level:2},
+  {en:"season",ja:"季節",level:2},
+  {en:"temperature",ja:"気温・温度",level:2},
+  {en:"storm",ja:"嵐",level:2},
+  {en:"typhoon",ja:"台風",level:2},
+  {en:"earthquake",ja:"地震",level:2},
+  {en:"flood",ja:"洪水",level:2},
+  {en:"drought",ja:"干ばつ",level:2},
+  {en:"climate",ja:"気候",level:2},
+  {en:"environment",ja:"環境",level:2},
+  {en:"nature",ja:"自然",level:2},
+  {en:"air",ja:"空気",level:2},
+  {en:"soil",ja:"土壌",level:2},
+  {en:"ocean",ja:"海",level:2},
+  {en:"island",ja:"島",level:2},
+  {en:"desert",ja:"砂漠",level:2},
+  {en:"jungle",ja:"ジャングル",level:2},
+  {en:"volcano",ja:"火山",level:2},
+  {en:"wave",ja:"波",level:2},
+  {en:"tide",ja:"潮",level:2},
+  {en:"become",ja:"〜になる",level:2},
+  {en:"seem",ja:"〜のようだ",level:2},
+  {en:"feel",ja:"感じる",level:2},
+  {en:"find",ja:"見つける",level:2},
+  {en:"keep",ja:"保つ・続ける",level:2},
+  {en:"leave",ja:"去る・残す・出発する",level:2},
+  {en:"change",ja:"変える",level:2},
+  {en:"move",ja:"動く・引越す",level:2},
+  {en:"enter",ja:"入る",level:2},
+  {en:"return",ja:"戻る",level:2},
+  {en:"arrive",ja:"到着する",level:2},
+  {en:"stay",ja:"滞在する",level:2},
+  {en:"spend",ja:"過ごす・使う",level:2},
+  {en:"enjoy",ja:"楽しむ",level:2},
+  {en:"hope",ja:"望む",level:2},
+  {en:"wish",ja:"願う",level:2},
+  {en:"miss",ja:"恋しく思う・逃す",level:2},
+  {en:"remember",ja:"覚えている",level:2},
+  {en:"forget",ja:"忘れる",level:2},
+  {en:"understand",ja:"理解する",level:2},
+  {en:"believe",ja:"信じる",level:2},
+  {en:"agree",ja:"同意する",level:2},
+  {en:"disagree",ja:"反対する",level:2},
+  {en:"decide",ja:"決める",level:2},
+  {en:"choose",ja:"選ぶ",level:2},
+  {en:"join",ja:"参加する",level:2},
+  {en:"follow",ja:"従う・追う",level:2},
+  {en:"lose",ja:"負ける・失う",level:2},
+  {en:"win",ja:"勝つ",level:2},
+  {en:"grow",ja:"育つ・成長する",level:2},
+  {en:"build",ja:"建てる",level:2},
+  {en:"break",ja:"壊す",level:2},
+  {en:"fix",ja:"直す",level:2},
+  {en:"carry",ja:"運ぶ",level:2},
+  {en:"drop",ja:"落とす",level:2},
+  {en:"pick",ja:"拾う・選ぶ",level:2},
+  {en:"cut",ja:"切る",level:2},
+  {en:"catch",ja:"捕まえる",level:2},
+  {en:"throw",ja:"投げる",level:2},
+  {en:"hit",ja:"打つ",level:2},
+  {en:"kick",ja:"蹴る",level:2},
+  {en:"push",ja:"押す",level:2},
+  {en:"pull",ja:"引く",level:2},
+  {en:"save",ja:"救う・貯める",level:2},
+  {en:"send",ja:"送る",level:2},
+  {en:"receive",ja:"受け取る",level:2},
+  {en:"share",ja:"分かち合う・共有する",level:2},
+  {en:"collect",ja:"集める",level:2},
+  {en:"check",ja:"確認する",level:2},
+  {en:"pay",ja:"払う",level:2},
+  {en:"borrow",ja:"借りる",level:2},
+  {en:"lend",ja:"貸す",level:2},
+  {en:"sell",ja:"売る",level:2},
+  {en:"print",ja:"印刷する",level:2},
+  {en:"prepare",ja:"準備する",level:2},
+  {en:"special",ja:"特別な",level:2},
+  {en:"wonderful",ja:"素晴らしい",level:2},
+  {en:"great",ja:"すばらしい・大きな",level:2},
+  {en:"excellent",ja:"優秀な",level:2},
+  {en:"perfect",ja:"完璧な",level:2},
+  {en:"terrible",ja:"ひどい",level:2},
+  {en:"amazing",ja:"驚くべき",level:2},
+  {en:"awful",ja:"ひどい",level:2},
+  {en:"useful",ja:"役に立つ",level:2},
+  {en:"careful",ja:"注意深い",level:2},
+  {en:"dangerous",ja:"危険な",level:2},
+  {en:"healthy",ja:"健康な",level:2},
+  {en:"lucky",ja:"幸運な",level:2},
+  {en:"smart",ja:"賢い",level:2},
+  {en:"clever",ja:"賢い",level:2},
+  {en:"brave",ja:"勇敢な",level:2},
+  {en:"honest",ja:"正直な",level:2},
+  {en:"polite",ja:"礼儀正しい",level:2},
+  {en:"friendly",ja:"親しみやすい",level:2},
+  {en:"gentle",ja:"優しい・穏やかな",level:2},
+  {en:"cheerful",ja:"元気な",level:2},
+  {en:"lonely",ja:"孤独な",level:2},
+  {en:"nervous",ja:"緊張した",level:2},
+  {en:"surprised",ja:"驚いた",level:2},
+  {en:"excited",ja:"興奮した",level:2},
+  {en:"bored",ja:"退屈した",level:2},
+  {en:"worried",ja:"心配した",level:2},
+  {en:"proud",ja:"誇りに思う",level:2},
+  {en:"cheap",ja:"安い",level:2},
+  {en:"expensive",ja:"高価な",level:2},
+  {en:"rich",ja:"豊かな・裕福な",level:2},
+  {en:"poor",ja:"貧しい・かわいそうな",level:2},
+  {en:"common",ja:"一般的な・共通の",level:2},
+  {en:"rare",ja:"珍しい",level:2},
+  {en:"fresh",ja:"新鮮な",level:2},
+  {en:"sweet",ja:"甘い",level:2},
+  {en:"delicious",ja:"おいしい",level:2},
+  {en:"spicy",ja:"辛い",level:2},
+  {en:"quiet",ja:"静かな",level:2},
+  {en:"loud",ja:"うるさい",level:2},
+  {en:"soft",ja:"柔らかい",level:2},
+  {en:"smooth",ja:"滑らかな",level:2},
+  {en:"sharp",ja:"鋭い",level:2},
+  {en:"flat",ja:"平らな",level:2},
+  {en:"thick",ja:"厚い",level:2},
+  {en:"thin",ja:"薄い",level:2},
+  {en:"wide",ja:"広い",level:2},
+  {en:"narrow",ja:"狭い",level:2},
+  {en:"because",ja:"なぜなら",level:2},
+  {en:"so",ja:"だから・とても",level:2},
+  {en:"but",ja:"しかし",level:2},
+  {en:"although",ja:"〜だけれども",level:2},
+  {en:"however",ja:"しかしながら",level:2},
+  {en:"when",ja:"〜の時",level:2},
+  {en:"while",ja:"〜の間",level:2},
+  {en:"if",ja:"もし〜なら",level:2},
+  {en:"before",ja:"〜の前に",level:2},
+  {en:"after",ja:"〜の後に",level:2},
+  {en:"until",ja:"〜まで",level:2},
+  {en:"since",ja:"〜以来",level:2},
+  {en:"finally",ja:"ついに",level:2},
+  {en:"suddenly",ja:"突然",level:2},
+  {en:"slowly",ja:"ゆっくり",level:2},
+  {en:"quickly",ja:"素早く",level:2},
+  {en:"quietly",ja:"静かに",level:2},
+  {en:"carefully",ja:"注意深く",level:2},
+  {en:"probably",ja:"おそらく",level:2},
+  {en:"certainly",ja:"確かに",level:2},
+  {en:"especially",ja:"特に",level:2},
+  {en:"actually",ja:"実は",level:2},
+  {en:"usually",ja:"たいてい",level:2},
+  {en:"recently",ja:"最近",level:2},
+  {en:"enough",ja:"十分に",level:2},
+
+// ── Level 3: 中2前半 ──
+  {en:"question",ja:"疑問",level:3},
+  {en:"work",ja:"仕事",level:3},
+  {en:"fact",ja:"事実",level:3},
+  {en:"truth",ja:"真実",level:3},
+  {en:"reason",ja:"理由",level:3},
+  {en:"result",ja:"結果",level:3},
+  {en:"effect",ja:"効果・影響",level:3},
+  {en:"cause",ja:"原因",level:3},
+  {en:"purpose",ja:"目的",level:3},
+  {en:"goal",ja:"目標",level:3},
+  {en:"aim",ja:"目的・狙い",level:3},
+  {en:"problem",ja:"問題",level:3},
+  {en:"solution",ja:"解決策",level:3},
+  {en:"opinion",ja:"意見",level:3},
+  {en:"view",ja:"見解・眺め",level:3},
+  {en:"thought",ja:"考え・思考",level:3},
+  {en:"feeling",ja:"感情・感覚",level:3},
+  {en:"experience",ja:"経験",level:3},
+  {en:"memory",ja:"記憶",level:3},
+  {en:"dream",ja:"夢",level:3},
+  {en:"fear",ja:"恐れ",level:3},
+  {en:"doubt",ja:"疑い",level:3},
+  {en:"chance",ja:"機会・チャンス",level:3},
+  {en:"opportunity",ja:"機会",level:3},
+  {en:"career",ja:"キャリア",level:3},
+  {en:"business",ja:"ビジネス",level:3},
+  {en:"company",ja:"会社",level:3},
+  {en:"office",ja:"オフィス",level:3},
+  {en:"meeting",ja:"会議・会合",level:3},
+  {en:"manager",ja:"マネージャー",level:3},
+  {en:"leader",ja:"リーダー",level:3},
+  {en:"member",ja:"メンバー",level:3},
+  {en:"staff",ja:"スタッフ",level:3},
+  {en:"engineer",ja:"エンジニア",level:3},
+  {en:"scientist",ja:"科学者",level:3},
+  {en:"artist",ja:"芸術家",level:3},
+  {en:"writer",ja:"作家",level:3},
+  {en:"reporter",ja:"記者",level:3},
+  {en:"pilot",ja:"パイロット",level:3},
+  {en:"chef",ja:"シェフ",level:3},
+  {en:"farmer",ja:"農家",level:3},
+  {en:"volunteer",ja:"ボランティア",level:3},
+  {en:"technology",ja:"テクノロジー",level:3},
+  {en:"internet",ja:"インターネット",level:3},
+  {en:"information",ja:"情報",level:3},
+  {en:"data",ja:"データ",level:3},
+  {en:"machine",ja:"機械",level:3},
+  {en:"robot",ja:"ロボット",level:3},
+  {en:"power",ja:"力・電力",level:3},
+  {en:"electricity",ja:"電気",level:3},
+  {en:"chemical",ja:"化学物質",level:3},
+  {en:"material",ja:"素材・材料",level:3},
+  {en:"experiment",ja:"実験",level:3},
+  {en:"research",ja:"研究",level:3},
+  {en:"invention",ja:"発明",level:3},
+  {en:"discovery",ja:"発見",level:3},
+  {en:"space",ja:"宇宙・空間",level:3},
+  {en:"planet",ja:"惑星",level:3},
+  {en:"universe",ja:"宇宙",level:3},
+  {en:"pollution",ja:"汚染",level:3},
+  {en:"waste",ja:"廃棄物・無駄にする",level:3},
+  {en:"recycling",ja:"リサイクル",level:3},
+  {en:"global",ja:"地球規模の",level:3},
+  {en:"warming",ja:"温暖化",level:3},
+  {en:"poverty",ja:"貧困",level:3},
+  {en:"hunger",ja:"飢え",level:3},
+  {en:"violence",ja:"暴力",level:3},
+  {en:"crime",ja:"犯罪",level:3},
+  {en:"disaster",ja:"災害",level:3},
+  {en:"accident",ja:"事故",level:3},
+  {en:"damage",ja:"被害・損害・損傷を与える",level:3},
+  {en:"safety",ja:"安全",level:3},
+  {en:"danger",ja:"危険",level:3},
+  {en:"risk",ja:"リスク",level:3},
+  {en:"issue",ja:"問題・課題",level:3},
+  {en:"topic",ja:"話題",level:3},
+  {en:"situation",ja:"状況",level:3},
+  {en:"speech",ja:"スピーチ",level:3},
+  {en:"conversation",ja:"会話",level:3},
+  {en:"discussion",ja:"討論",level:3},
+  {en:"presentation",ja:"発表",level:3},
+  {en:"report",ja:"報告する・レポート",level:3},
+  {en:"article",ja:"記事",level:3},
+  {en:"essay",ja:"エッセイ・論文",level:3},
+  {en:"diary",ja:"日記",level:3},
+  {en:"blog",ja:"ブログ",level:3},
+  {en:"podcast",ja:"ポッドキャスト",level:3},
+  {en:"social",ja:"社会的な・社交的な",level:3},
+  {en:"media",ja:"メディア",level:3},
+  {en:"advertisement",ja:"広告",level:3},
+  {en:"interview",ja:"インタビュー",level:3},
+  {en:"survey",ja:"調査",level:3},
+  {en:"achieve",ja:"達成する",level:3},
+  {en:"succeed",ja:"成功する",level:3},
+  {en:"fail",ja:"失敗する",level:3},
+  {en:"improve",ja:"改善する",level:3},
+  {en:"develop",ja:"発展する・開発する",level:3},
+  {en:"create",ja:"創る",level:3},
+  {en:"produce",ja:"生産する",level:3},
+  {en:"design",ja:"デザインする",level:3},
+  {en:"discover",ja:"発見する",level:3},
+  {en:"invent",ja:"発明する",level:3},
+  {en:"explore",ja:"探索する",level:3},
+  {en:"examine",ja:"調べる",level:3},
+  {en:"analyze",ja:"分析する",level:3},
+  {en:"solve",ja:"解く・解決する",level:3},
+  {en:"explain",ja:"説明する",level:3},
+  {en:"describe",ja:"描写する",level:3},
+  {en:"express",ja:"表現する",level:3},
+  {en:"communicate",ja:"伝える",level:3},
+  {en:"introduce",ja:"紹介する",level:3},
+  {en:"present",ja:"発表する",level:3},
+  {en:"suggest",ja:"提案する",level:3},
+  {en:"recommend",ja:"勧める",level:3},
+  {en:"offer",ja:"提供する",level:3},
+  {en:"accept",ja:"受け入れる",level:3},
+  {en:"refuse",ja:"断る",level:3},
+  {en:"allow",ja:"許可する",level:3},
+  {en:"prevent",ja:"防ぐ",level:3},
+  {en:"protect",ja:"守る",level:3},
+  {en:"support",ja:"支援する",level:3},
+  {en:"encourage",ja:"励ます",level:3},
+  {en:"notice",ja:"気づく",level:3},
+  {en:"realize",ja:"気づく・実現する",level:3},
+  {en:"recognize",ja:"認識する",level:3},
+  {en:"imagine",ja:"想像する",level:3},
+  {en:"consider",ja:"考慮する",level:3},
+  {en:"compare",ja:"比べる",level:3},
+  {en:"connect",ja:"繋ぐ",level:3},
+  {en:"combine",ja:"組み合わせる",level:3},
+  {en:"include",ja:"含む",level:3},
+  {en:"exclude",ja:"除外する",level:3},
+  {en:"contain",ja:"含む",level:3},
+  {en:"depend",ja:"依存する",level:3},
+  {en:"belong",ja:"属する",level:3},
+  {en:"exist",ja:"存在する",level:3},
+  {en:"appear",ja:"現れる",level:3},
+  {en:"disappear",ja:"消える",level:3},
+  {en:"happen",ja:"起こる",level:3},
+  {en:"occur",ja:"起こる",level:3},
+  {en:"continue",ja:"続く・続ける",level:3},
+  {en:"begin",ja:"始まる",level:3},
+  {en:"end",ja:"終わる",level:3},
+  {en:"increase",ja:"増える・増やす",level:3},
+  {en:"decrease",ja:"減る・減らす",level:3},
+  {en:"spread",ja:"広がる・広める",level:3},
+  {en:"reduce",ja:"減らす",level:3},
+  {en:"raise",ja:"上げる・育てる",level:3},
+  {en:"lower",ja:"下げる",level:3},
+  {en:"plant",ja:"植える",level:3},
+  {en:"recycle",ja:"リサイクルする",level:3},
+  {en:"destroy",ja:"破壊する",level:3},
+  {en:"repair",ja:"修理する",level:3},
+  {en:"recover",ja:"回復する",level:3},
+  {en:"escape",ja:"逃げる",level:3},
+  {en:"hide",ja:"隠れる・隠す",level:3},
+  {en:"chase",ja:"追いかける",level:3},
+  {en:"attack",ja:"攻撃する",level:3},
+  {en:"fight",ja:"戦う",level:3},
+  {en:"argue",ja:"議論する・言い争う",level:3},
+  {en:"debate",ja:"議論する",level:3},
+  {en:"discuss",ja:"話し合う",level:3},
+  {en:"record",ja:"記録する",level:3},
+  {en:"measure",ja:"測る",level:3},
+  {en:"count",ja:"数える",level:3},
+  {en:"calculate",ja:"計算する",level:3},
+  {en:"able",ja:"できる",level:3},
+  {en:"possible",ja:"可能な",level:3},
+  {en:"impossible",ja:"不可能な",level:3},
+  {en:"necessary",ja:"必要な",level:3},
+  {en:"serious",ja:"深刻な・真剣な",level:3},
+  {en:"certain",ja:"確実な",level:3},
+  {en:"clear",ja:"明確な・澄んだ",level:3},
+  {en:"simple",ja:"シンプルな",level:3},
+  {en:"complex",ja:"複雑な",level:3},
+  {en:"various",ja:"さまざまな",level:3},
+  {en:"similar",ja:"似ている",level:3},
+  {en:"equal",ja:"等しい",level:3},
+  {en:"main",ja:"主要な",level:3},
+  {en:"major",ja:"主要な・大きな",level:3},
+  {en:"minor",ja:"小さな・重要でない",level:3},
+  {en:"general",ja:"一般的な",level:3},
+  {en:"specific",ja:"具体的な",level:3},
+  {en:"original",ja:"独自の・元の",level:3},
+  {en:"natural",ja:"自然な",level:3},
+  {en:"normal",ja:"普通の",level:3},
+  {en:"usual",ja:"いつもの",level:3},
+  {en:"traditional",ja:"伝統的な",level:3},
+  {en:"modern",ja:"現代の",level:3},
+  {en:"ancient",ja:"古代の",level:3},
+  {en:"international",ja:"国際的な",level:3},
+  {en:"national",ja:"国家の",level:3},
+  {en:"local",ja:"地元の",level:3},
+  {en:"environmental",ja:"環境の",level:3},
+  {en:"scientific",ja:"科学的な",level:3},
+  {en:"physical",ja:"身体的な",level:3},
+  {en:"mental",ja:"精神的な",level:3},
+  {en:"public",ja:"公的な",level:3},
+  {en:"private",ja:"私的な",level:3},
+  {en:"official",ja:"公式の",level:3},
+  {en:"basic",ja:"基本的な",level:3},
+  {en:"advanced",ja:"上級の",level:3},
+  {en:"successful",ja:"成功した",level:3},
+  {en:"active",ja:"活動的な",level:3},
+  {en:"creative",ja:"創造的な",level:3},
+  {en:"independent",ja:"独立した",level:3},
+  {en:"responsible",ja:"責任感のある",level:3},
+  {en:"comfortable",ja:"快適な",level:3},
+  {en:"convenient",ja:"便利な",level:3},
+  {en:"familiar",ja:"よく知っている",level:3},
+  {en:"foreign",ja:"外国の",level:3},
+  {en:"eager",ja:"熱心な",level:3},
+  {en:"curious",ja:"好奇心旺盛な",level:3},
+  {en:"generous",ja:"気前の良い",level:3},
+  {en:"patient",ja:"辛抱強い",level:3},
+  {en:"confident",ja:"自信のある",level:3},
+  {en:"negative",ja:"否定的な",level:3},
+  {en:"positive",ja:"肯定的な",level:3},
+
+// ── Level 4: 中2後半 ──
+  {en:"right",ja:"権利",level:4},
+  {en:"train",ja:"訓練する",level:4},
+  {en:"election",ja:"選挙",level:4},
+  {en:"president",ja:"大統領・会長",level:4},
+  {en:"prime",ja:"主要な・首相の",level:4},
+  {en:"minister",ja:"大臣",level:4},
+  {en:"democracy",ja:"民主主義",level:4},
+  {en:"freedom",ja:"自由",level:4},
+  {en:"justice",ja:"正義",level:4},
+  {en:"duty",ja:"義務",level:4},
+  {en:"responsibility",ja:"責任",level:4},
+  {en:"policy",ja:"政策",level:4},
+  {en:"agreement",ja:"合意",level:4},
+  {en:"contract",ja:"契約",level:4},
+  {en:"organization",ja:"組織",level:4},
+  {en:"institution",ja:"機関・制度",level:4},
+  {en:"community",ja:"地域社会・コミュニティ",level:4},
+  {en:"minority",ja:"少数派",level:4},
+  {en:"majority",ja:"多数派",level:4},
+  {en:"equality",ja:"平等",level:4},
+  {en:"discrimination",ja:"差別",level:4},
+  {en:"economy",ja:"経済",level:4},
+  {en:"income",ja:"収入",level:4},
+  {en:"salary",ja:"給料",level:4},
+  {en:"tax",ja:"税金",level:4},
+  {en:"trade",ja:"貿易",level:4},
+  {en:"export",ja:"輸出",level:4},
+  {en:"import",ja:"輸入",level:4},
+  {en:"industry",ja:"産業",level:4},
+  {en:"agriculture",ja:"農業",level:4},
+  {en:"production",ja:"生産",level:4},
+  {en:"consumption",ja:"消費",level:4},
+  {en:"investment",ja:"投資",level:4},
+  {en:"profit",ja:"利益",level:4},
+  {en:"loss",ja:"損失",level:4},
+  {en:"budget",ja:"予算",level:4},
+  {en:"debt",ja:"借金",level:4},
+  {en:"growth",ja:"成長",level:4},
+  {en:"development",ja:"発展・開発",level:4},
+  {en:"resource",ja:"資源",level:4},
+  {en:"supply",ja:"供給",level:4},
+  {en:"education",ja:"教育",level:4},
+  {en:"university",ja:"大学",level:4},
+  {en:"degree",ja:"学位",level:4},
+  {en:"knowledge",ja:"知識",level:4},
+  {en:"wisdom",ja:"知恵",level:4},
+  {en:"skill",ja:"技術・スキル",level:4},
+  {en:"ability",ja:"能力",level:4},
+  {en:"talent",ja:"才能",level:4},
+  {en:"effort",ja:"努力",level:4},
+  {en:"achievement",ja:"達成・成果",level:4},
+  {en:"scholarship",ja:"奨学金",level:4},
+  {en:"examination",ja:"試験",level:4},
+  {en:"graduation",ja:"卒業",level:4},
+  {en:"curriculum",ja:"カリキュラム",level:4},
+  {en:"lecture",ja:"講義",level:4},
+  {en:"assignment",ja:"課題",level:4},
+  {en:"project",ja:"プロジェクト",level:4},
+  {en:"cooperation",ja:"協力",level:4},
+  {en:"competition",ja:"競争",level:4},
+  {en:"evaluation",ja:"評価",level:4},
+  {en:"heritage",ja:"遺産",level:4},
+  {en:"civilization",ja:"文明",level:4},
+  {en:"literature",ja:"文学",level:4},
+  {en:"novel",ja:"小説",level:4},
+  {en:"poetry",ja:"詩",level:4},
+  {en:"theater",ja:"劇場",level:4},
+  {en:"performance",ja:"公演・パフォーマンス",level:4},
+  {en:"exhibition",ja:"展覧会",level:4},
+  {en:"sculpture",ja:"彫刻",level:4},
+  {en:"painting",ja:"絵画",level:4},
+  {en:"photography",ja:"写真撮影",level:4},
+  {en:"architecture",ja:"建築",level:4},
+  {en:"fashion",ja:"ファッション",level:4},
+  {en:"symbol",ja:"シンボル",level:4},
+  {en:"ceremony",ja:"式典",level:4},
+  {en:"ritual",ja:"儀式",level:4},
+  {en:"myth",ja:"神話",level:4},
+  {en:"legend",ja:"伝説",level:4},
+  {en:"sustainability",ja:"持続可能性",level:4},
+  {en:"conservation",ja:"保護・保存",level:4},
+  {en:"ecosystem",ja:"生態系",level:4},
+  {en:"biodiversity",ja:"生物多様性",level:4},
+  {en:"extinction",ja:"絶滅",level:4},
+  {en:"species",ja:"種",level:4},
+  {en:"habitat",ja:"生息地",level:4},
+  {en:"carbon",ja:"炭素",level:4},
+  {en:"emission",ja:"排出",level:4},
+  {en:"renewable",ja:"再生可能な",level:4},
+  {en:"solar",ja:"太陽の",level:4},
+  {en:"nuclear",ja:"核の",level:4},
+  {en:"fossil",ja:"化石",level:4},
+  {en:"deforestation",ja:"森林破壊",level:4},
+  {en:"contamination",ja:"汚染",level:4},
+  {en:"evaluate",ja:"評価する",level:4},
+  {en:"implement",ja:"実施する",level:4},
+  {en:"establish",ja:"設立する・確立する",level:4},
+  {en:"maintain",ja:"維持する",level:4},
+  {en:"demonstrate",ja:"実証する・示す",level:4},
+  {en:"investigate",ja:"調査する",level:4},
+  {en:"contribute",ja:"貢献する",level:4},
+  {en:"participate",ja:"参加する",level:4},
+  {en:"cooperate",ja:"協力する",level:4},
+  {en:"negotiate",ja:"交渉する",level:4},
+  {en:"compromise",ja:"妥協する",level:4},
+  {en:"resolve",ja:"解決する",level:4},
+  {en:"overcome",ja:"克服する",level:4},
+  {en:"challenge",ja:"挑戦する",level:4},
+  {en:"accomplish",ja:"成し遂げる",level:4},
+  {en:"influence",ja:"影響を与える",level:4},
+  {en:"affect",ja:"影響する",level:4},
+  {en:"transform",ja:"変換する",level:4},
+  {en:"adapt",ja:"適応する",level:4},
+  {en:"evolve",ja:"進化する",level:4},
+  {en:"expand",ja:"拡大する",level:4},
+  {en:"extend",ja:"延ばす",level:4},
+  {en:"limit",ja:"制限する",level:4},
+  {en:"restrict",ja:"制限する",level:4},
+  {en:"promote",ja:"促進する・昇進させる",level:4},
+  {en:"advertise",ja:"宣伝する",level:4},
+  {en:"publish",ja:"出版する",level:4},
+  {en:"broadcast",ja:"放送する",level:4},
+  {en:"distribute",ja:"配布する",level:4},
+  {en:"transport",ja:"輸送する",level:4},
+  {en:"manufacture",ja:"製造する",level:4},
+  {en:"process",ja:"処理する",level:4},
+  {en:"operate",ja:"操作する・運営する",level:4},
+  {en:"manage",ja:"管理する",level:4},
+  {en:"organize",ja:"組織する",level:4},
+  {en:"lead",ja:"率いる",level:4},
+  {en:"motivate",ja:"動機づける",level:4},
+  {en:"inspire",ja:"刺激する",level:4},
+  {en:"educate",ja:"教育する",level:4},
+  {en:"graduate",ja:"卒業する",level:4},
+  {en:"specialize",ja:"専門とする",level:4},
+  {en:"dedicate",ja:"捧げる",level:4},
+  {en:"commit",ja:"約束する・専念する",level:4},
+  {en:"concentrate",ja:"集中する",level:4},
+  {en:"focus",ja:"集中する",level:4},
+  {en:"prioritize",ja:"優先する",level:4},
+  {en:"balance",ja:"バランスをとる",level:4},
+  {en:"efficient",ja:"効率的な",level:4},
+  {en:"effective",ja:"効果的な",level:4},
+  {en:"practical",ja:"実用的な",level:4},
+  {en:"theoretical",ja:"理論的な",level:4},
+  {en:"logical",ja:"論理的な",level:4},
+  {en:"rational",ja:"合理的な",level:4},
+  {en:"reasonable",ja:"理にかなった",level:4},
+  {en:"appropriate",ja:"適切な",level:4},
+  {en:"accurate",ja:"正確な",level:4},
+  {en:"precise",ja:"正確な",level:4},
+  {en:"detailed",ja:"詳細な",level:4},
+  {en:"comprehensive",ja:"包括的な",level:4},
+  {en:"significant",ja:"重要な",level:4},
+  {en:"essential",ja:"不可欠な",level:4},
+  {en:"fundamental",ja:"根本的な",level:4},
+  {en:"outstanding",ja:"際立った",level:4},
+  {en:"remarkable",ja:"注目すべき",level:4},
+  {en:"typical",ja:"典型的な",level:4},
+  {en:"unique",ja:"ユニークな",level:4},
+  {en:"universal",ja:"普遍的な",level:4},
+  {en:"flexible",ja:"柔軟な",level:4},
+  {en:"stable",ja:"安定した",level:4},
+  {en:"sustainable",ja:"持続可能な",level:4},
+  {en:"harmful",ja:"有害な",level:4},
+  {en:"beneficial",ja:"有益な",level:4},
+  {en:"valuable",ja:"価値のある",level:4},
+  {en:"worthwhile",ja:"価値がある",level:4},
+  {en:"ambitious",ja:"野心的な",level:4},
+  {en:"determined",ja:"断固とした",level:4},
+  {en:"disciplined",ja:"規律ある",level:4},
+  {en:"dedicated",ja:"献身的な",level:4},
+  {en:"passionate",ja:"情熱的な",level:4},
+  {en:"enthusiastic",ja:"熱意のある",level:4},
+  {en:"optimistic",ja:"楽観的な",level:4},
+  {en:"pessimistic",ja:"悲観的な",level:4},
+  {en:"objective",ja:"客観的な",level:4},
+  {en:"subjective",ja:"主観的な",level:4},
+
+// ── Level 5: 中3前半 ──
+  {en:"process",ja:"プロセス",level:5},
+  {en:"concept",ja:"概念",level:5},
+  {en:"principle",ja:"原則",level:5},
+  {en:"theory",ja:"理論",level:5},
+  {en:"hypothesis",ja:"仮説",level:5},
+  {en:"evidence",ja:"証拠",level:5},
+  {en:"argument",ja:"論拠・議論",level:5},
+  {en:"perspective",ja:"視点",level:5},
+  {en:"approach",ja:"アプローチ・方法",level:5},
+  {en:"assumption",ja:"前提・仮定",level:5},
+  {en:"conclusion",ja:"結論",level:5},
+  {en:"judgment",ja:"判断",level:5},
+  {en:"criteria",ja:"基準",level:5},
+  {en:"standard",ja:"基準・標準",level:5},
+  {en:"value",ja:"価値",level:5},
+  {en:"belief",ja:"信念",level:5},
+  {en:"attitude",ja:"態度",level:5},
+  {en:"behavior",ja:"行動",level:5},
+  {en:"character",ja:"性格・文字",level:5},
+  {en:"personality",ja:"個性・性格",level:5},
+  {en:"identity",ja:"アイデンティティ",level:5},
+  {en:"biology",ja:"生物学",level:5},
+  {en:"gene",ja:"遺伝子",level:5},
+  {en:"cell",ja:"細胞",level:5},
+  {en:"organ",ja:"臓器",level:5},
+  {en:"virus",ja:"ウイルス",level:5},
+  {en:"bacteria",ja:"細菌",level:5},
+  {en:"immune",ja:"免疫の",level:5},
+  {en:"symptom",ja:"症状",level:5},
+  {en:"treatment",ja:"治療",level:5},
+  {en:"surgery",ja:"手術",level:5},
+  {en:"vaccine",ja:"ワクチン",level:5},
+  {en:"nutrition",ja:"栄養",level:5},
+  {en:"protein",ja:"タンパク質",level:5},
+  {en:"vitamin",ja:"ビタミン",level:5},
+  {en:"mineral",ja:"ミネラル",level:5},
+  {en:"calorie",ja:"カロリー",level:5},
+  {en:"obesity",ja:"肥満",level:5},
+  {en:"depression",ja:"うつ病・不況",level:5},
+  {en:"anxiety",ja:"不安",level:5},
+  {en:"psychology",ja:"心理学",level:5},
+  {en:"algorithm",ja:"アルゴリズム",level:5},
+  {en:"software",ja:"ソフトウェア",level:5},
+  {en:"hardware",ja:"ハードウェア",level:5},
+  {en:"network",ja:"ネットワーク",level:5},
+  {en:"database",ja:"データベース",level:5},
+  {en:"interface",ja:"インターフェース",level:5},
+  {en:"application",ja:"アプリケーション",level:5},
+  {en:"system",ja:"システム",level:5},
+  {en:"function",ja:"機能",level:5},
+  {en:"feature",ja:"特徴・機能",level:5},
+  {en:"version",ja:"バージョン",level:5},
+  {en:"update",ja:"更新",level:5},
+  {en:"security",ja:"セキュリティ",level:5},
+  {en:"privacy",ja:"プライバシー",level:5},
+  {en:"digital",ja:"デジタルの",level:5},
+  {en:"virtual",ja:"仮想の",level:5},
+  {en:"artificial",ja:"人工の",level:5},
+  {en:"intelligence",ja:"知性・AI",level:5},
+  {en:"globalization",ja:"グローバル化",level:5},
+  {en:"migration",ja:"移住",level:5},
+  {en:"refugee",ja:"難民",level:5},
+  {en:"immigration",ja:"移民",level:5},
+  {en:"diversity",ja:"多様性",level:5},
+  {en:"inclusion",ja:"包含・包摂",level:5},
+  {en:"tolerance",ja:"寛容",level:5},
+  {en:"prejudice",ja:"偏見",level:5},
+  {en:"stereotype",ja:"固定観念",level:5},
+  {en:"conflict",ja:"紛争",level:5},
+  {en:"terrorism",ja:"テロリズム",level:5},
+  {en:"humanitarian",ja:"人道主義的な",level:5},
+  {en:"aid",ja:"援助",level:5},
+  {en:"charity",ja:"慈善",level:5},
+  {en:"donation",ja:"寄付",level:5},
+  {en:"inequality",ja:"不平等",level:5},
+  {en:"access",ja:"アクセス",level:5},
+  {en:"atmosphere",ja:"大気",level:5},
+  {en:"ozone",ja:"オゾン",level:5},
+  {en:"greenhouse",ja:"温室",level:5},
+  {en:"glacier",ja:"氷河",level:5},
+  {en:"erosion",ja:"侵食",level:5},
+  {en:"radiation",ja:"放射線",level:5},
+  {en:"toxic",ja:"有毒な",level:5},
+  {en:"organic",ja:"有機の",level:5},
+  {en:"biodegradable",ja:"生分解性の",level:5},
+  {en:"preservation",ja:"保存",level:5},
+  {en:"restoration",ja:"回復・修復",level:5},
+  {en:"perceive",ja:"知覚する",level:5},
+  {en:"interpret",ja:"解釈する",level:5},
+  {en:"assess",ja:"評価する",level:5},
+  {en:"monitor",ja:"監視する",level:5},
+  {en:"regulate",ja:"規制する",level:5},
+  {en:"enforce",ja:"施行する",level:5},
+  {en:"violate",ja:"違反する",level:5},
+  {en:"reform",ja:"改革する",level:5},
+  {en:"revise",ja:"改訂する",level:5},
+  {en:"propose",ja:"提案する",level:5},
+  {en:"advocate",ja:"主張する・支持する",level:5},
+  {en:"oppose",ja:"反対する",level:5},
+  {en:"criticize",ja:"批判する",level:5},
+  {en:"justify",ja:"正当化する",level:5},
+  {en:"confirm",ja:"確認する",level:5},
+  {en:"verify",ja:"確かめる",level:5},
+  {en:"guarantee",ja:"保証する",level:5},
+  {en:"ensure",ja:"確実にする",level:5},
+  {en:"require",ja:"必要とする",level:5},
+  {en:"demand",ja:"要求する",level:5},
+  {en:"request",ja:"依頼する",level:5},
+  {en:"insist",ja:"主張する",level:5},
+  {en:"emphasize",ja:"強調する",level:5},
+  {en:"highlight",ja:"強調する",level:5},
+  {en:"acknowledge",ja:"認める",level:5},
+  {en:"admit",ja:"認める",level:5},
+  {en:"deny",ja:"否定する",level:5},
+  {en:"reject",ja:"拒否する",level:5},
+  {en:"approve",ja:"承認する",level:5},
+  {en:"consent",ja:"同意する",level:5},
+  {en:"hesitate",ja:"ためらう",level:5},
+  {en:"abandon",ja:"捨てる",level:5},
+  {en:"sacrifice",ja:"犠牲にする",level:5},
+  {en:"pursue",ja:"追求する",level:5},
+  {en:"seek",ja:"探し求める",level:5},
+  {en:"detect",ja:"検出する",level:5},
+  {en:"identify",ja:"識別する",level:5},
+  {en:"classify",ja:"分類する",level:5},
+  {en:"distinguish",ja:"区別する",level:5},
+  {en:"differentiate",ja:"差別化する",level:5},
+  {en:"summarize",ja:"要約する",level:5},
+  {en:"translate",ja:"翻訳する",level:5},
+  {en:"collaborate",ja:"協力する",level:5},
+  {en:"coordinate",ja:"調整する",level:5},
+  {en:"delegate",ja:"委任する",level:5},
+  {en:"supervise",ja:"監督する",level:5},
+  {en:"inevitable",ja:"避けられない",level:5},
+  {en:"urgent",ja:"緊急の",level:5},
+  {en:"vital",ja:"不可欠な",level:5},
+  {en:"crucial",ja:"重大な",level:5},
+  {en:"critical",ja:"批判的な・重大な",level:5},
+  {en:"controversial",ja:"議論を呼ぶ",level:5},
+  {en:"sophisticated",ja:"洗練された",level:5},
+  {en:"innovative",ja:"革新的な",level:5},
+  {en:"progressive",ja:"進歩的な",level:5},
+  {en:"conservative",ja:"保守的な",level:5},
+  {en:"liberal",ja:"自由主義の",level:5},
+  {en:"democratic",ja:"民主的な",level:5},
+  {en:"authoritative",ja:"権威ある",level:5},
+  {en:"transparent",ja:"透明な",level:5},
+  {en:"accountable",ja:"説明責任のある",level:5},
+  {en:"reliable",ja:"信頼できる",level:5},
+  {en:"consistent",ja:"一貫した",level:5},
+  {en:"diverse",ja:"多様な",level:5},
+  {en:"inclusive",ja:"包括的な",level:5},
+  {en:"vulnerable",ja:"脆弱な",level:5},
+  {en:"resilient",ja:"回復力のある",level:5},
+  {en:"dynamic",ja:"ダイナミックな",level:5},
+  {en:"competitive",ja:"競争的な",level:5},
+  {en:"collaborative",ja:"協力的な",level:5},
+  {en:"aggressive",ja:"攻撃的な",level:5},
+  {en:"passive",ja:"受動的な",level:5},
+  {en:"proactive",ja:"積極的な",level:5},
+  {en:"reactive",ja:"反応的な",level:5},
+  {en:"abstract",ja:"抽象的な",level:5},
+  {en:"concrete",ja:"具体的な",level:5},
+  {en:"implicit",ja:"暗黙の",level:5},
+  {en:"explicit",ja:"明示的な",level:5},
+  {en:"inherent",ja:"固有の",level:5},
+  {en:"relevant",ja:"関連した",level:5},
+  {en:"adequate",ja:"十分な",level:5},
+  {en:"excessive",ja:"過度の",level:5},
+  {en:"moderate",ja:"適度な",level:5},
+  {en:"gradual",ja:"段階的な",level:5},
+  {en:"dramatic",ja:"劇的な",level:5},
+
+// ── Level 6: 中3後半 ──
+  {en:"contest",ja:"争う",level:6},
+  {en:"phenomenon",ja:"現象",level:6},
+  {en:"mechanism",ja:"仕組み・メカニズム",level:6},
+  {en:"framework",ja:"枠組み",level:6},
+  {en:"structure",ja:"構造",level:6},
+  {en:"hierarchy",ja:"階層",level:6},
+  {en:"dimension",ja:"次元・側面",level:6},
+  {en:"spectrum",ja:"スペクトル・範囲",level:6},
+  {en:"paradox",ja:"逆説",level:6},
+  {en:"dilemma",ja:"ジレンマ",level:6},
+  {en:"implication",ja:"含意・影響",level:6},
+  {en:"correlation",ja:"相関関係",level:6},
+  {en:"causation",ja:"因果関係",level:6},
+  {en:"consequence",ja:"結果・影響",level:6},
+  {en:"significance",ja:"重要性",level:6},
+  {en:"priority",ja:"優先事項",level:6},
+  {en:"limitation",ja:"制限・限界",level:6},
+  {en:"potential",ja:"可能性・潜在的な",level:6},
+  {en:"capacity",ja:"容量・能力",level:6},
+  {en:"narrative",ja:"物語・語り",level:6},
+  {en:"ethics",ja:"倫理",level:6},
+  {en:"morality",ja:"道徳",level:6},
+  {en:"integrity",ja:"誠実さ",level:6},
+  {en:"transparency",ja:"透明性",level:6},
+  {en:"accountability",ja:"説明責任",level:6},
+  {en:"sovereignty",ja:"主権",level:6},
+  {en:"autonomy",ja:"自律性",level:6},
+  {en:"authority",ja:"権威",level:6},
+  {en:"legitimacy",ja:"正当性",level:6},
+  {en:"credibility",ja:"信頼性",level:6},
+  {en:"consensus",ja:"合意",level:6},
+  {en:"tension",ja:"緊張・対立",level:6},
+  {en:"contradiction",ja:"矛盾",level:6},
+  {en:"ambiguity",ja:"曖昧さ",level:6},
+  {en:"nuance",ja:"ニュアンス",level:6},
+  {en:"bias",ja:"偏見",level:6},
+  {en:"empathy",ja:"共感",level:6},
+  {en:"compassion",ja:"思いやり",level:6},
+  {en:"innovation",ja:"革新",level:6},
+  {en:"disruption",ja:"破壊的変化",level:6},
+  {en:"paradigm",ja:"パラダイム",level:6},
+  {en:"quantum",ja:"量子",level:6},
+  {en:"genome",ja:"ゲノム",level:6},
+  {en:"nanotechnology",ja:"ナノテクノロジー",level:6},
+  {en:"biotechnology",ja:"バイオテクノロジー",level:6},
+  {en:"cybersecurity",ja:"サイバーセキュリティ",level:6},
+  {en:"automation",ja:"自動化",level:6},
+  {en:"infrastructure",ja:"インフラ",level:6},
+  {en:"resilience",ja:"回復力",level:6},
+  {en:"efficiency",ja:"効率性",level:6},
+  {en:"optimization",ja:"最適化",level:6},
+  {en:"scalability",ja:"拡張性",level:6},
+  {en:"geopolitics",ja:"地政学",level:6},
+  {en:"multilateralism",ja:"多国間主義",level:6},
+  {en:"diplomacy",ja:"外交",level:6},
+  {en:"sanction",ja:"制裁・制裁を加える",level:6},
+  {en:"treaty",ja:"条約",level:6},
+  {en:"alliance",ja:"同盟",level:6},
+  {en:"intervention",ja:"介入",level:6},
+  {en:"reconciliation",ja:"和解",level:6},
+  {en:"reparation",ja:"賠償",level:6},
+  {en:"asylum",ja:"망命・避難",level:6},
+  {en:"displacement",ja:"移動・強制退去",level:6},
+  {en:"stateless",ja:"無国籍の",level:6},
+  {en:"epidemic",ja:"流行病",level:6},
+  {en:"pandemic",ja:"世界的大流行",level:6},
+  {en:"articulate",ja:"はっきり述べる",level:6},
+  {en:"elaborate",ja:"詳しく述べる",level:6},
+  {en:"contextualize",ja:"文脈に置く",level:6},
+  {en:"conceptualize",ja:"概念化する",level:6},
+  {en:"systematize",ja:"系統化する",level:6},
+  {en:"institutionalize",ja:"制度化する",level:6},
+  {en:"rationalize",ja:"合理化する",level:6},
+  {en:"generalize",ja:"一般化する",level:6},
+  {en:"revolutionize",ja:"革命を起こす",level:6},
+  {en:"facilitate",ja:"促進する",level:6},
+  {en:"stimulate",ja:"刺激する",level:6},
+  {en:"accelerate",ja:"加速する",level:6},
+  {en:"alleviate",ja:"軽減する",level:6},
+  {en:"mitigate",ja:"緩和する",level:6},
+  {en:"exacerbate",ja:"悪化させる",level:6},
+  {en:"perpetuate",ja:"永続させる",level:6},
+  {en:"undermine",ja:"蝕む・弱体化させる",level:6},
+  {en:"reinforce",ja:"強化する",level:6},
+  {en:"amplify",ja:"増幅する",level:6},
+  {en:"diminish",ja:"減少させる",level:6},
+  {en:"jeopardize",ja:"危険にさらす",level:6},
+  {en:"rectify",ja:"修正する",level:6},
+  {en:"reconcile",ja:"和解させる",level:6},
+  {en:"mediate",ja:"仲裁する",level:6},
+  {en:"arbitrate",ja:"仲裁する",level:6},
+  {en:"impose",ja:"課す",level:6},
+  {en:"comply",ja:"従う",level:6},
+  {en:"adhere",ja:"固守する",level:6},
+  {en:"deviate",ja:"逸脱する",level:6},
+  {en:"conform",ja:"従う・合致する",level:6},
+  {en:"dispute",ja:"論争する",level:6},
+  {en:"contradict",ja:"矛盾する",level:6},
+  {en:"attribute",ja:"〜に起因する",level:6},
+  {en:"ascribe",ja:"〜のせいにする",level:6},
+  {en:"infer",ja:"推論する",level:6},
+  {en:"deduce",ja:"演繹する",level:6},
+  {en:"synthesize",ja:"統合する",level:6},
+  {en:"integrate",ja:"統合する",level:6},
+  {en:"incorporate",ja:"取り入れる",level:6},
+  {en:"encompass",ja:"包含する",level:6},
+  {en:"ambiguous",ja:"曖昧な",level:6},
+  {en:"unprecedented",ja:"前例のない",level:6},
+  {en:"substantial",ja:"かなりの",level:6},
+  {en:"considerable",ja:"かなりの",level:6},
+  {en:"negligible",ja:"無視できるほど小さい",level:6},
+  {en:"marginal",ja:"わずかな",level:6},
+  {en:"profound",ja:"深い・重大な",level:6},
+  {en:"intrinsic",ja:"本質的な",level:6},
+  {en:"extrinsic",ja:"外部の",level:6},
+  {en:"autonomous",ja:"自律的な",level:6},
+  {en:"hierarchical",ja:"階層的な",level:6},
+  {en:"empirical",ja:"経験的な",level:6},
+  {en:"interdisciplinary",ja:"学際的な",level:6},
+  {en:"multifaceted",ja:"多面的な",level:6},
+  {en:"systematic",ja:"体系的な",level:6},
+  {en:"rigorous",ja:"厳密な・厳格な",level:6},
+  {en:"diligent",ja:"勤勉な",level:6},
+  {en:"meticulous",ja:"細心の",level:6},
+  {en:"thorough",ja:"徹底的な",level:6},
+  {en:"coherent",ja:"首尾一貫した",level:6},
+  {en:"eloquent",ja:"雄弁な",level:6},
+  {en:"concise",ja:"簡潔な",level:6},
+  {en:"vague",ja:"曖昧な",level:6},
+  {en:"obscure",ja:"不明確な",level:6},
+  {en:"plausible",ja:"もっともらしい",level:6},
+  {en:"legitimate",ja:"正当な",level:6},
+  {en:"arbitrary",ja:"恣意的な",level:6},
+  {en:"imminent",ja:"差し迫った",level:6},
+  {en:"chronic",ja:"慢性的な",level:6},
+  {en:"acute",ja:"急性の・深刻な",level:6},
+  {en:"volatile",ja:"不安定な",level:6},
+  {en:"fragile",ja:"壊れやすい",level:6},
+  {en:"robust",ja:"堅牢な",level:6},
+
+];
+
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* ══════════════════════════════════════════
+   DESIGN: ポップ・明るい・中学生向け
+   フォント: Fredoka One (見出し) + M PLUS Rounded 1c (本文)
+   カラー: 白ベース + イエロー/オレンジ/ティール/ピンクのアクセント
+══════════════════════════════════════════ */
+:root {
+  --bg:      #fff9f0;
+  --white:   #ffffff;
+  --yellow:  #ffd93d;
+  --orange:  #ff6b35;
+  --pink:    #ff8fab;
+  --teal:    #06d6a0;
+  --blue:    #4cc9f0;
+  --purple:  #7b5ea7;
+  --lime:    #c8f04a;
+  --red:     #ff4757;
+  --ink:     #2a2a2a;
+  --ink2:    #777;
+  --r:       18px;
+  --rl:      26px;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:'M PLUS Rounded 1c',sans-serif;
+  background:var(--bg);
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+/* ── Blobs ── */
+.blob{position:fixed;border-radius:50%;filter:blur(70px);opacity:.3;pointer-events:none;z-index:0;animation:blobFloat 9s ease-in-out infinite;}
+.b1{width:350px;height:350px;background:var(--yellow);top:-100px;left:-100px;animation-delay:0s;}
+.b2{width:300px;height:300px;background:var(--pink);top:40%;right:-80px;animation-delay:3s;}
+.b3{width:280px;height:280px;background:var(--teal);bottom:-80px;left:15%;animation-delay:6s;}
+@keyframes blobFloat{0%,100%{transform:translate(0,0)scale(1);}33%{transform:translate(14px,-18px)scale(1.05);}66%{transform:translate(-10px,12px)scale(.96);}}
+
+/* ── Root / App ── */
+#root{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;padding-bottom:60px;}
+#app{width:100%;max-width:580px;padding:12px 14px 0;}
+
+/* ── Header ── */
+.hdr{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:16px 14px 0;width:100%;max-width:580px;
+}
+.logo{font-family:'Fredoka One',cursive;font-size:1.65rem;color:var(--orange);display:flex;align-items:center;gap:6px;text-shadow:2px 3px 0 rgba(255,107,53,.18);}
+.logo-star{animation:spin 5s linear infinite;display:inline-block;}
+@keyframes spin{to{transform:rotate(360deg);}}
+.hdr-chips{display:flex;gap:8px;}
+.chip{background:var(--white);border-radius:999px;padding:5px 13px;font-size:.77rem;font-weight:800;color:var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.09);display:flex;align-items:center;gap:4px;}
+.chip-v{color:var(--orange);}
+
+/* ── Screen transitions ── */
+.screen{display:none;}
+.screen.active{display:flex;flex-direction:column;gap:13px;animation:popIn .3s cubic-bezier(.34,1.56,.64,1);}
+@keyframes popIn{from{opacity:0;transform:scale(.93)translateY(8px);}to{opacity:1;transform:scale(1)translateY(0);}}
+
+/* ════════════════════════════
+   HOME
+════════════════════════════ */
+.hero{
+  background:linear-gradient(135deg,var(--yellow),var(--orange));
+  border-radius:var(--rl);padding:30px 22px 26px;text-align:center;
+  box-shadow:0 8px 28px rgba(255,107,53,.3),inset 0 2px 0 rgba(255,255,255,.25);
+  position:relative;overflow:hidden;
+}
+.hero::after{content:'✦ ✧ ✦';position:absolute;bottom:10px;right:14px;font-size:1rem;color:rgba(255,255,255,.35);letter-spacing:6px;}
+.hero-emoji{font-size:3.2rem;display:block;animation:bounce 2.2s ease-in-out infinite;}
+@keyframes bounce{0%,100%{transform:translateY(0);}50%{transform:translateY(-9px);}}
+.hero-title{font-family:'Fredoka One',cursive;font-size:1.9rem;color:#fff;margin-top:8px;text-shadow:2px 3px 0 rgba(0,0,0,.1);}
+.hero-sub{color:rgba(255,255,255,.9);font-size:.85rem;margin-top:5px;font-weight:700;}
+
+.stats-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+.stat-box{background:var(--white);border-radius:var(--r);padding:13px 8px;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.07);border-bottom:4px solid var(--yellow);}
+.stat-box:nth-child(2){border-color:var(--pink);}
+.stat-box:nth-child(3){border-color:var(--teal);}
+.sb-val{font-family:'Fredoka One',cursive;font-size:1.75rem;color:var(--ink);}
+.sb-lbl{font-size:.68rem;color:var(--ink2);margin-top:2px;font-weight:700;}
+
+.sec-lbl{font-size:.72rem;font-weight:800;color:var(--ink2);text-transform:uppercase;letter-spacing:1.5px;padding-left:2px;}
+
+/* Level map */
+.level-map{display:flex;flex-direction:column;gap:9px;}
+.lv-card{
+  background:var(--white);border-radius:var(--r);padding:14px 16px;
+  display:flex;align-items:center;gap:13px;
+  box-shadow:0 3px 0 var(--lc-s,#ddd),0 5px 16px rgba(0,0,0,.07);
+  cursor:pointer;transition:transform .15s,box-shadow .15s;
+  border-left:5px solid var(--lc,#ddd);
+  position:relative;overflow:hidden;
+}
+.lv-card.locked{opacity:.45;cursor:not-allowed;}
+.lv-card.recommended::after{
+  content:'推奨';position:absolute;top:8px;right:10px;
+  background:var(--orange);color:#fff;font-size:.6rem;font-weight:800;
+  padding:2px 8px;border-radius:999px;
+}
+.lv-card:not(.locked):hover{transform:translateY(-3px);box-shadow:0 6px 0 var(--lc-s,#ddd),0 10px 24px rgba(0,0,0,.1);}
+.lv-card:not(.locked):active{transform:translateY(0);box-shadow:0 2px 0 var(--lc-s,#ddd);}
+.lv-icon{font-size:1.8rem;flex-shrink:0;}
+.lv-info{flex:1;}
+.lv-name{font-family:'Fredoka One',cursive;font-size:1rem;color:var(--ink);}
+.lv-meta{font-size:.72rem;color:var(--ink2);margin-top:3px;font-weight:700;}
+.lv-bar-wrap{width:80px;flex-shrink:0;}
+.lv-bar-bg{background:#f0ece8;border-radius:999px;height:8px;overflow:hidden;}
+.lv-bar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--lc),var(--lc-s));transition:width .5s ease;}
+.lv-pct{font-size:.65rem;color:var(--ink2);text-align:right;margin-top:3px;font-weight:800;}
+.lv-lock{font-size:1.3rem;flex-shrink:0;}
+
+/* Mode selector (bottom sheet style) */
+.mode-sheet{
+  background:var(--white);border-radius:var(--rl);padding:18px 16px;
+  box-shadow:0 6px 28px rgba(0,0,0,.1);
+}
+.mode-sheet-title{font-family:'Fredoka One',cursive;font-size:1.05rem;color:var(--ink);margin-bottom:12px;display:flex;align-items:center;gap:6px;}
+.mode-grid{display:grid;grid-template-columns:1fr 1fr;gap:9px;}
+.mode-btn{
+  background:var(--bg);border:2px solid #ece8e2;border-radius:var(--r);
+  padding:14px 10px;text-align:center;cursor:pointer;
+  transition:all .15s;
+  box-shadow:0 3px 0 var(--mb-s,#ddd);
+}
+.mode-btn:hover{transform:translateY(-2px);border-color:var(--mb-c);box-shadow:0 5px 0 var(--mb-s);}
+.mode-btn:active{transform:translateY(0);box-shadow:0 1px 0 var(--mb-s);}
+.mode-btn[data-m="choice"]   {--mb-c:var(--blue);  --mb-s:#3ab4de;}
+.mode-btn[data-m="spell"]    {--mb-c:var(--lime);  --mb-s:#a8cc30;}
+.mode-btn[data-m="listen"]   {--mb-c:var(--teal);  --mb-s:#04b385;}
+.mode-btn[data-m="listspell"]{--mb-c:var(--pink);  --mb-s:#e07090;}
+.mode-btn[data-m="weak"]     {--mb-c:var(--orange);--mb-s:#cc4a1a;}
+.mode-btn-icon{font-size:1.7rem;display:block;margin-bottom:5px;}
+.mode-btn-name{font-family:'Fredoka One',cursive;font-size:.88rem;color:var(--ink);}
+.mode-btn-desc{font-size:.65rem;color:var(--ink2);margin-top:3px;font-weight:700;line-height:1.4;}
+.weak-btn{
+  grid-column:1/-1;
+  background:linear-gradient(135deg,#fff5f0,#ffe8e0);
+  border-color:var(--orange);
+  display:flex;align-items:center;gap:12px;
+  padding:12px 16px;
+  text-align:left;
+}
+.weak-btn .mode-btn-icon{font-size:1.4rem;margin:0;flex-shrink:0;}
+.weak-btn .mode-btn-name{font-size:.9rem;}
+
+/* ════════════════════════════
+   LEVEL CHECK
+════════════════════════════ */
+.lc-header{
+  background:linear-gradient(135deg,var(--purple),#a67fd4);
+  border-radius:var(--rl);padding:22px 20px;text-align:center;
+  box-shadow:0 6px 24px rgba(123,94,167,.3);
+}
+.lc-title{font-family:'Fredoka One',cursive;font-size:1.5rem;color:#fff;text-shadow:1px 2px 0 rgba(0,0,0,.1);}
+.lc-sub{color:rgba(255,255,255,.85);font-size:.82rem;margin-top:5px;font-weight:700;}
+.lc-progress{
+  background:var(--white);border-radius:var(--r);padding:14px 16px;
+  box-shadow:0 3px 12px rgba(0,0,0,.07);
+}
+.lc-prog-lv{font-family:'Fredoka One',cursive;font-size:.9rem;color:var(--purple);margin-bottom:8px;}
+.lc-dots{display:flex;gap:6px;flex-wrap:wrap;}
+.lc-dot{width:28px;height:28px;border-radius:50%;background:#f0ece8;display:flex;align-items:center;justify-content:center;font-size:.75rem;font-weight:800;transition:all .2s;}
+.lc-dot.correct{background:var(--teal);color:#fff;}
+.lc-dot.wrong{background:var(--red);color:#fff;}
+.lc-dot.current{background:var(--yellow);color:var(--ink);box-shadow:0 0 0 3px rgba(255,217,61,.4);}
+
+/* ════════════════════════════
+   QUIZ
+════════════════════════════ */
+.qz-header{display:flex;align-items:center;gap:10px;}
+.back-btn{
+  background:var(--white);border:2px solid #ece8e2;color:var(--ink2);
+  border-radius:var(--r);padding:7px 13px;cursor:pointer;
+  font-family:inherit;font-size:.8rem;font-weight:800;transition:all .15s;white-space:nowrap;
+}
+.back-btn:hover{border-color:var(--orange);color:var(--orange);}
+.prog-track{flex:1;background:#fde8d8;border-radius:999px;height:11px;overflow:hidden;}
+.prog-fill{height:100%;background:linear-gradient(90deg,var(--yellow),var(--orange));border-radius:999px;transition:width .4s cubic-bezier(.34,1.56,.64,1);}
+.q-badge{background:var(--orange);color:#fff;border-radius:999px;padding:4px 11px;font-size:.76rem;font-weight:800;white-space:nowrap;}
+
+.combo-bar{
+  background:var(--white);border-radius:var(--r);padding:9px 14px;
+  display:flex;align-items:center;justify-content:space-between;
+  box-shadow:0 2px 10px rgba(0,0,0,.06);min-height:42px;transition:background .3s;
+}
+.combo-bar.hot{background:linear-gradient(90deg,#fff8e8,#ffe8c8);}
+.combo-l{font-size:.8rem;color:var(--ink2);font-weight:700;}
+.combo-r{font-family:'Fredoka One',cursive;font-size:1.05rem;color:var(--orange);}
+
+.q-card{
+  background:var(--white);border-radius:var(--rl);padding:28px 20px 22px;
+  text-align:center;box-shadow:0 5px 22px rgba(0,0,0,.08);
+}
+.q-pill{
+  display:inline-flex;align-items:center;gap:5px;
+  border-radius:999px;padding:4px 13px;font-size:.7rem;font-weight:800;margin-bottom:14px;
+}
+.q-jp{font-family:'Fredoka One',cursive;font-size:2rem;color:var(--ink);line-height:1.3;letter-spacing:.5px;}
+.q-hint{color:var(--ink2);font-size:.82rem;margin-top:6px;font-weight:700;}
+
+.listen-btn{
+  display:inline-flex;align-items:center;gap:8px;
+  background:linear-gradient(135deg,var(--teal),var(--blue));color:#fff;
+  border:none;border-radius:999px;padding:13px 26px;
+  font-family:'Fredoka One',cursive;font-size:1rem;cursor:pointer;
+  margin-top:12px;box-shadow:0 4px 0 #04a07c,0 6px 18px rgba(6,214,160,.35);
+  transition:all .15s;
+}
+.listen-btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 #04a07c,0 10px 22px rgba(6,214,160,.4);}
+.listen-btn:active{transform:translateY(2px);box-shadow:0 2px 0 #04a07c;}
+.listen-btn.speaking{animation:speakPulse .6s ease-in-out infinite;}
+.listen-btn.pulse-hint{animation:hintPulse 1.4s ease-in-out;}
+@keyframes hintPulse{0%{transform:scale(1);}30%{transform:scale(1.12);}60%{transform:scale(1);}80%{transform:scale(1.06);}100%{transform:scale(1);}}
+@keyframes speakPulse{0%,100%{box-shadow:0 4px 0 #04a07c,0 6px 18px rgba(6,214,160,.35);}50%{box-shadow:0 4px 0 #04a07c,0 6px 32px rgba(6,214,160,.7);}}
+
+/* Choices */
+.choices{display:flex;flex-direction:column;gap:9px;}
+.choice-btn{
+  background:var(--white);border:2.5px solid #ece8e2;color:var(--ink);
+  border-radius:var(--r);padding:15px 18px;
+  font-family:'Fredoka One',cursive;font-size:1.05rem;
+  text-align:left;cursor:pointer;transition:all .15s;
+  display:flex;align-items:center;gap:11px;
+  box-shadow:0 3px 0 #ddd;letter-spacing:.3px;
+}
+.choice-btn:hover:not(:disabled){border-color:var(--blue);background:#f0faff;transform:translateY(-2px);box-shadow:0 5px 0 #3ab4de;}
+.choice-btn.correct{border-color:var(--teal);background:#e8fdf6;color:#029e72;box-shadow:0 3px 0 #04b385;animation:cBounce .35s cubic-bezier(.34,1.56,.64,1);}
+.choice-btn.wrong{border-color:var(--red);background:#fff0f0;color:var(--red);box-shadow:0 3px 0 #cc3344;}
+@keyframes cBounce{0%{transform:scale(1);}50%{transform:scale(1.04);}100%{transform:scale(1);}}
+.c-lbl{width:30px;height:30px;border-radius:50%;background:#f0ece8;display:flex;align-items:center;justify-content:center;font-size:.78rem;flex-shrink:0;transition:all .15s;font-weight:800;}
+.choice-btn.correct .c-lbl{background:var(--teal);color:#fff;}
+.choice-btn.wrong   .c-lbl{background:var(--red);color:#fff;}
+
+/* Spell */
+.spell-wrap{display:flex;flex-direction:column;gap:9px;}
+.spell-input{
+  background:var(--white);border:2.5px solid #ece8e2;color:var(--ink);
+  border-radius:var(--r);padding:17px 18px;
+  font-family:'Fredoka One',cursive;font-size:1.35rem;
+  letter-spacing:3px;text-align:center;outline:none;
+  transition:all .2s;box-shadow:0 3px 0 #ddd;
+}
+.spell-input:focus{border-color:var(--blue);box-shadow:0 3px 0 #3ab4de;}
+.spell-input.correct{border-color:var(--teal);background:#e8fdf6;color:#029e72;box-shadow:0 3px 0 #04b385;}
+.spell-input.wrong{border-color:var(--red);background:#fff0f0;color:var(--red);box-shadow:0 3px 0 #cc3344;animation:shake .3s;}
+@keyframes shake{0%,100%{transform:translateX(0);}20%{transform:translateX(-7px);}40%{transform:translateX(7px);}60%{transform:translateX(-4px);}80%{transform:translateX(4px);}}
+.submit-btn{
+  background:linear-gradient(135deg,var(--orange),#ff3b1f);color:#fff;
+  border:none;border-radius:var(--r);padding:15px;
+  font-family:'Fredoka One',cursive;font-size:1rem;cursor:pointer;
+  box-shadow:0 4px 0 #c0390d,0 6px 18px rgba(255,107,53,.35);transition:all .15s;
+}
+.submit-btn:hover{transform:translateY(-2px);box-shadow:0 6px 0 #c0390d,0 10px 22px rgba(255,107,53,.4);}
+.submit-btn:active{transform:translateY(2px);box-shadow:0 2px 0 #c0390d;}
+
+/* Feedback */
+.feedback{
+  border-radius:var(--r);padding:14px 16px;font-weight:800;font-size:.95rem;
+  text-align:center;line-height:1.55;
+  animation:feedIn .3s cubic-bezier(.34,1.56,.64,1);
+}
+.feedback.correct{background:#e8fdf6;border:2.5px solid var(--teal);color:#029e72;}
+.feedback.wrong  {background:#fff0f0;border:2.5px solid var(--red);color:var(--red);}
+@keyframes feedIn{from{opacity:0;transform:scale(.9);}to{opacity:1;transform:scale(1);}}
+
+.example-box{
+  background:#f8f4ff;border:2px solid #d4c5f5;border-radius:var(--r);
+  padding:12px 14px;font-size:.82rem;line-height:1.6;
+  animation:feedIn .3s cubic-bezier(.34,1.56,.64,1) .1s both;
+}
+.example-en{font-weight:800;color:var(--purple);}
+.example-en mark{background:rgba(123,94,167,.15);border-radius:4px;padding:1px 3px;}
+.example-ja{color:var(--ink2);margin-top:3px;}
+
+.next-btn{
+  background:linear-gradient(135deg,var(--purple),#9b75d4);color:#fff;
+  border:none;border-radius:var(--r);padding:15px;
+  font-family:'Fredoka One',cursive;font-size:1rem;cursor:pointer;
+  box-shadow:0 4px 0 #5a3f80,0 6px 18px rgba(123,94,167,.35);
+  transition:all .15s;text-align:center;
+}
+.next-btn:hover{transform:translateY(-2px);}
+.next-btn:active{transform:translateY(2px);box-shadow:0 2px 0 #5a3f80;}
+
+/* ════════════════════════════
+   RESULT
+════════════════════════════ */
+.result-hero{
+  background:linear-gradient(135deg,var(--purple),#c77dff);
+  border-radius:var(--rl);padding:28px 20px;text-align:center;
+  box-shadow:0 8px 28px rgba(123,94,167,.35);
+}
+.res-emoji{font-size:3.2rem;display:block;animation:bounce 2s ease-in-out infinite;}
+.res-grade{font-family:'Fredoka One',cursive;font-size:1.4rem;color:#fff;margin-top:5px;text-shadow:1px 2px 0 rgba(0,0,0,.12);}
+.res-score{font-family:'Fredoka One',cursive;font-size:3.2rem;color:var(--yellow);text-shadow:2px 3px 0 rgba(0,0,0,.1);line-height:1.1;}
+.res-score-sub{color:rgba(255,255,255,.8);font-size:.82rem;font-weight:700;margin-top:3px;}
+
+.res-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;}
+.rss{background:var(--white);border-radius:var(--r);padding:13px 8px;text-align:center;box-shadow:0 3px 10px rgba(0,0,0,.07);border-bottom:4px solid var(--yellow);}
+.rss:nth-child(2){border-color:var(--pink);}
+.rss:nth-child(3){border-color:var(--teal);}
+.rss-val{font-family:'Fredoka One',cursive;font-size:1.5rem;color:var(--ink);}
+.rss-lbl{font-size:.68rem;color:var(--ink2);margin-top:2px;font-weight:700;}
+
+/* Unlock banner */
+.unlock-banner{
+  background:linear-gradient(135deg,var(--yellow),var(--orange));
+  border-radius:var(--rl);padding:20px;text-align:center;
+  box-shadow:0 6px 22px rgba(255,107,53,.35);
+  animation:unlockPop .5s cubic-bezier(.34,1.56,.64,1);
+}
+@keyframes unlockPop{from{opacity:0;transform:scale(.8);}to{opacity:1;transform:scale(1);}}
+.unlock-title{font-family:'Fredoka One',cursive;font-size:1.5rem;color:#fff;text-shadow:2px 2px 0 rgba(0,0,0,.1);}
+.unlock-sub{color:rgba(255,255,255,.9);font-size:.85rem;font-weight:700;margin-top:4px;}
+
+/* Session progress (解放判定) */
+.session-prog{
+  background:var(--white);border-radius:var(--r);padding:14px 16px;
+  box-shadow:0 3px 10px rgba(0,0,0,.07);
+}
+.sp-title{font-size:.78rem;font-weight:800;color:var(--ink2);margin-bottom:8px;}
+.sp-row{display:flex;gap:6px;align-items:center;margin-bottom:5px;}
+.sp-mode{font-size:.72rem;font-weight:800;color:var(--ink2);width:90px;flex-shrink:0;}
+.sp-dots{display:flex;gap:5px;}
+.sp-dot{width:22px;height:22px;border-radius:50%;background:#f0ece8;display:flex;align-items:center;justify-content:center;font-size:.62rem;font-weight:800;}
+.sp-dot.pass{background:var(--teal);color:#fff;}
+.sp-dot.fail{background:var(--red);color:#fff;}
+.sp-dot.empty{background:#e8e4e0;}
+.sp-need{font-size:.68rem;color:var(--ink2);margin-top:6px;font-weight:700;}
+
+/* Wrong list */
+.wrong-card{background:var(--white);border-radius:var(--rl);padding:16px 18px;box-shadow:0 4px 14px rgba(0,0,0,.07);border-top:5px solid var(--pink);}
+.wrong-title{font-family:'Fredoka One',cursive;font-size:.95rem;color:var(--orange);margin-bottom:9px;}
+.wrong-item{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1.5px dashed #f0e8e0;font-size:.85rem;}
+.wrong-item:last-child{border:none;}
+.wi-en{font-family:'Fredoka One',cursive;font-size:.95rem;color:var(--teal);}
+.wi-ja{color:var(--ink2);font-weight:700;}
+
+/* Action buttons */
+.action-btns{display:flex;flex-direction:column;gap:9px;}
+.btn-wr{background:linear-gradient(135deg,var(--pink),#ff6b9d);color:#fff;border:none;border-radius:var(--r);padding:15px;font-family:'Fredoka One',cursive;font-size:.95rem;cursor:pointer;box-shadow:0 4px 0 #c0556d,0 5px 16px rgba(255,143,171,.4);transition:all .15s;text-align:center;}
+.btn-wr:hover{transform:translateY(-2px);}
+.btn-rt{background:linear-gradient(135deg,var(--orange),#ff3b1f);color:#fff;border:none;border-radius:var(--r);padding:15px;font-family:'Fredoka One',cursive;font-size:.95rem;cursor:pointer;box-shadow:0 4px 0 #c0390d,0 5px 16px rgba(255,107,53,.4);transition:all .15s;text-align:center;}
+.btn-rt:hover{transform:translateY(-2px);}
+.btn-hm{background:var(--white);border:2.5px solid #ece8e2;color:var(--ink2);border-radius:var(--r);padding:13px;font-family:'Fredoka One',cursive;font-size:.95rem;cursor:pointer;text-align:center;transition:all .15s;}
+.btn-hm:hover{border-color:var(--orange);color:var(--orange);}
+
+/* ── Confetti ── */
+.confetti-p{position:fixed;pointer-events:none;z-index:9999;animation:cFall linear forwards;}
+@keyframes cFall{0%{opacity:1;transform:translateY(0)rotate(0deg);}100%{opacity:0;transform:translateY(105vh)rotate(720deg);}}
+
+/* ── Level colors ── */
+.lv1{--lc:var(--blue);   --lc-s:#3ab4de;}
+.lv2{--lc:var(--lime);   --lc-s:#a8cc30;}
+.lv3{--lc:var(--teal);   --lc-s:#04b385;}
+.lv4{--lc:var(--orange); --lc-s:#c0390d;}
+.lv5{--lc:var(--pink);   --lc-s:#e07090;}
+.lv6{--lc:var(--purple); --lc-s:#5a3f80;}
+
+@media(max-width:400px){
+  .mode-grid{grid-template-columns:1fr;}
+  .weak-btn{grid-column:1;}
+  .q-jp{font-size:1.65rem;}
+  .hero-title{font-size:1.6rem;}
+}
+</style>
+</head>
+<body>
+<div class="blob b1"></div>
+<div class="blob b2"></div>
+<div class="blob b3"></div>
+
+<div id="root">
+<header class="hdr">
+  <div class="logo"><span class="logo-star">⭐</span>たんごスター</div>
+  <div class="hdr-chips">
+    <div class="chip">🔥<span class="chip-v" id="hd-combo">0</span></div>
+    <div class="chip">✨<span class="chip-v" id="hd-total">0</span></div>
+  </div>
+</header>
+
+<div id="app">
+
+<!-- ══ HOME ══ -->
+<div id="sc-home" class="screen active">
+  <div class="hero">
+    <span class="hero-emoji">🚀</span>
+    <div class="hero-title">英単語マスター！</div>
+    <div class="hero-sub">中学〜高校入試レベル · 1,294語収録</div>
+  </div>
+
+  <div class="stats-row">
+    <div class="stat-box"><div class="sb-val" id="hm-master">0</div><div class="sb-lbl">🏆 マスター</div></div>
+    <div class="stat-box"><div class="sb-val" id="hm-total">0</div><div class="sb-lbl">💯 累計正解</div></div>
+    <div class="stat-box"><div class="sb-val" id="hm-best">0</div><div class="sb-lbl">⚡ 最高コンボ</div></div>
+  </div>
+
+  <div class="sec-lbl">📚 レベルをえらぼう</div>
+
+  <div class="level-map" id="level-map"></div>
+
+  <div class="mode-sheet" id="mode-sheet" style="display:none">
+    <div class="mode-sheet-title" id="mode-sheet-title">🎮 モードをえらぼう</div>
+    <div class="mode-grid">
+      <div class="mode-btn" data-m="choice"    onclick="startMode('choice')">
+        <span class="mode-btn-icon">🎯</span>
+        <div class="mode-btn-name">3択クイズ</div>
+        <div class="mode-btn-desc">日本語→英語 選択式</div>
+      </div>
+      <div class="mode-btn" data-m="spell"     onclick="startMode('spell')">
+        <span class="mode-btn-icon">✏️</span>
+        <div class="mode-btn-name">スペルテスト</div>
+        <div class="mode-btn-desc">日本語→英語 入力式</div>
+      </div>
+      <div class="mode-btn" data-m="listen"    onclick="startMode('listen')">
+        <span class="mode-btn-icon">🎧</span>
+        <div class="mode-btn-name">リスニング3択</div>
+        <div class="mode-btn-desc">音声→英語 選択式</div>
+      </div>
+      <div class="mode-btn" data-m="listspell" onclick="startMode('listspell')">
+        <span class="mode-btn-icon">🎤</span>
+        <div class="mode-btn-name">聴いてスペル</div>
+        <div class="mode-btn-desc">音声→英語 入力式 🔥</div>
+      </div>
+      <div class="mode-btn weak-btn" data-m="weak" id="weak-btn" onclick="startMode('weak')">
+        <span class="mode-btn-icon">💪</span>
+        <div>
+          <div class="mode-btn-name">苦手克服モード</div>
+          <div class="mode-btn-desc">スコアの低い単語だけ特訓！</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ══ LEVEL CHECK ══ -->
+<div id="sc-check" class="screen">
+  <div class="lc-header">
+    <div class="lc-title">🔍 レベルチェック</div>
+    <div class="lc-sub">あなたの実力を確認します（最大36問）</div>
+  </div>
+  <div class="lc-progress">
+    <div class="lc-prog-lv" id="lc-lv-label">Level 1 確認中…</div>
+    <div class="lc-dots" id="lc-dots"></div>
+  </div>
+  <div class="q-card">
+    <div class="q-pill" id="lc-pill" style="background:#e0f4ff;color:#0077aa">🎯 3択クイズ</div>
+    <div class="q-jp" id="lc-jp"></div>
+  </div>
+  <div class="choices" id="lc-choices"></div>
+  <div class="feedback" id="lc-feedback" style="display:none"></div>
+</div>
+
+<!-- ══ QUIZ ══ -->
+<div id="sc-quiz" class="screen">
+  <div class="qz-header">
+    <button class="back-btn" onclick="goHome()">← もどる</button>
+    <div class="prog-track"><div class="prog-fill" id="prog-fill" style="width:0%"></div></div>
+    <div class="q-badge" id="q-badge">1/10</div>
+  </div>
+  <div class="combo-bar" id="combo-bar">
+    <div class="combo-l" id="combo-l">コンボ</div>
+    <div class="combo-r" id="combo-r">0</div>
+  </div>
+  <div class="q-card">
+    <div class="q-pill" id="q-pill"></div>
+    <div class="q-jp"   id="q-jp"></div>
+    <div class="q-hint" id="q-hint"></div>
+    <button class="listen-btn" id="listen-btn" onclick="speakWord()" style="display:none">🔊 音声を聴く</button>
+  </div>
+  <div class="choices"   id="choices-wrap"></div>
+  <div class="spell-wrap" id="spell-wrap" style="display:none">
+    <input class="spell-input" id="spell-input" type="text" placeholder="ここに入力…"
+      autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false">
+    <button class="submit-btn" onclick="checkSpell()">答え合わせ ✓</button>
+  </div>
+  <div class="feedback"   id="feedback"   style="display:none"></div>
+  <div class="example-box" id="example-box" style="display:none"></div>
+  <button class="next-btn" id="next-btn"  onclick="nextQ()" style="display:none">つぎへ →</button>
+</div>
+
+<!-- ══ RESULT ══ -->
+<div id="sc-result" class="screen">
+  <div class="result-hero">
+    <span class="res-emoji" id="res-emoji"></span>
+    <div class="res-grade"  id="res-grade"></div>
+    <div class="res-score"  id="res-score"></div>
+    <div class="res-score-sub">正解 / 全問題</div>
+  </div>
+  <div class="res-stats">
+    <div class="rss"><div class="rss-val" id="rs-acc">0%</div><div class="rss-lbl">📊 正答率</div></div>
+    <div class="rss"><div class="rss-val" id="rs-combo">0</div><div class="rss-lbl">⚡ 最高コンボ</div></div>
+    <div class="rss"><div class="rss-val" id="rs-time">0s</div><div class="rss-lbl">⏱ 時間</div></div>
+  </div>
+  <div class="session-prog" id="session-prog" style="display:none">
+    <div class="sp-title">🔓 レベル解放まで</div>
+    <div id="sp-rows"></div>
+    <div class="sp-need" id="sp-need"></div>
+  </div>
+  <div class="unlock-banner" id="unlock-banner" style="display:none">
+    <div style="font-size:2.5rem">🎉</div>
+    <div class="unlock-title" id="unlock-title"></div>
+    <div class="unlock-sub"   id="unlock-sub"></div>
+  </div>
+  <div class="wrong-card" id="wrong-card" style="display:none">
+    <div class="wrong-title">⚠️ 間違えた単語</div>
+    <div id="wrong-list"></div>
+  </div>
+  <div class="action-btns">
+    <button class="btn-wr" id="btn-wr" onclick="retryWrong()" style="display:none">🔄 間違えた単語だけ再挑戦！</button>
+    <button class="btn-rt"             onclick="retryMode()">↺ もう一度同じモード</button>
+    <button class="btn-hm"             onclick="goHome()">🏠 ホームにもどる</button>
+  </div>
+</div>
+
+</div><!-- #app -->
+</div><!-- #root -->
+
+<script>
+'use strict';
+// ══════════════════════════════════════════════════════════════
+//  CONSTANTS
+// ══════════════════════════════════════════════════════════════
+const LEVEL_INFO = [
+  null,
+  {name:'中1前半', icon:'🌱', color:'var(--blue)'},
+  {name:'中1後半', icon:'🌿', color:'var(--lime)'},
+  {name:'中2前半', icon:'🌳', color:'var(--teal)'},
+  {name:'中2後半', icon:'🌟', color:'var(--orange)'},
+  {name:'中3前半', icon:'🔥', color:'var(--pink)'},
+  {name:'中3後半', icon:'🏆', color:'var(--purple)'},
+];
+
+// 解放条件: spell/listspell 両方で直近3セッション連続90%以上
+const UNLOCK_SESSIONS = 3;
+const UNLOCK_THRESHOLD = 90; // %
+
+// ══════════════════════════════════════════════════════════════
+//  STORAGE
+// ══════════════════════════════════════════════════════════════
+const STORE_KEY = 'tangostar_v1';
+let S = loadStore();
+
+function defaultStore() {
+  return {
+    levelStatus: {1:'active',2:'locked',3:'locked',4:'locked',5:'locked',6:'locked'},
+    checkDone: false,
+    recentSessions: {spell:{},listspell:{}}, // {lv: [90,100,...]}
+    wordScores: {},    // {en: score}
+    stats: {totalCorrect:0, totalSessions:0, bestCombo:0},
+  };
+}
+function loadStore() {
+  try {
+    const d = JSON.parse(localStorage.getItem(STORE_KEY)||'null');
+    if (!d) return defaultStore();
+    // 旧データとマージ
+    const def = defaultStore();
+    return {...def, ...d,
+      levelStatus:  {...def.levelStatus,  ...(d.levelStatus||{})},
+      recentSessions: {
+        spell:    {...(d.recentSessions?.spell||{})},
+        listspell:{...(d.recentSessions?.listspell||{})},
+      },
+      wordScores: d.wordScores||{},
+      stats: {...def.stats, ...(d.stats||{})},
+    };
+  } catch(e){ return defaultStore(); }
+}
+function saveStore() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(S)); } catch(e){}
+}
+
+// ══════════════════════════════════════════════════════════════
+//  QUIZ STATE
+// ══════════════════════════════════════════════════════════════
+let mode='choice', curLevel=1, questions=[], qi=0, correct=0,
+    combo=0, bestCombo=0, wrongList=[], startTime=0,
+    answered=false, curWord=null, modeWordPool=[];
+
+// ── ログ用変数 ──
+let qStartTime   = 0;   // 1問の表示開始時刻
+let listenCount  = 0;   // リスニングボタン押下回数（1問単位）
+let spellAttempts= 0;   // スペル入力試行回数（1問単位）
+let wordLogs     = [];  // セッション内の1問ごとのログ
+
+// レベルチェック状態
+let lcPhase=false, lcLevel=1, lcResults={}, lcQueue=[];
+
+// ══════════════════════════════════════════════════════════════
+//  INIT
+// ══════════════════════════════════════════════════════════════
+renderHome();
+
+function renderHome() {
+  // ヘッダー
+  document.getElementById('hd-combo').textContent = S.stats.bestCombo;
+  document.getElementById('hd-total').textContent = S.stats.totalCorrect;
+  // stats
+  const mastered = Object.values(S.wordScores).filter(v=>v>=10).length;
+  document.getElementById('hm-master').textContent = mastered;
+  document.getElementById('hm-total').textContent  = S.stats.totalCorrect;
+  document.getElementById('hm-best').textContent   = S.stats.bestCombo;
+
+  // レベルマップ
+  const map = document.getElementById('level-map');
+  map.innerHTML = '';
+  // 推奨レベル = 最初の active レベル
+  const recLv = parseInt(Object.entries(S.levelStatus).find(([l,s])=>s==='active')?.[0]||'1');
+
+  for (let lv=1; lv<=6; lv++) {
+    const st   = S.levelStatus[lv];
+    const info = LEVEL_INFO[lv];
+    const wordsInLv = WORDS.filter(w=>w.level===lv);
+    const mastered  = wordsInLv.filter(w=>(S.wordScores[w.en]||0)>=10).length;
+    const pct       = wordsInLv.length ? Math.round(mastered/wordsInLv.length*100) : 0;
+
+    const card = document.createElement('div');
+    card.className = `lv-card lv${lv}${st==='locked'?' locked':''}${lv===recLv?' recommended':''}`;
+    card.innerHTML = `
+      <div class="lv-icon">${info.icon}</div>
+      <div class="lv-info">
+        <div class="lv-name">Level ${lv}：${info.name}</div>
+        <div class="lv-meta">${wordsInLv.length}語 · マスター${mastered}語</div>
+      </div>
+      ${st==='locked'
+        ? `<div class="lv-lock">🔒</div>`
+        : `<div class="lv-bar-wrap">
+            <div class="lv-bar-bg"><div class="lv-bar-fill" style="width:${pct}%"></div></div>
+            <div class="lv-pct">${pct}%</div>
+          </div>`
+      }
+    `;
+    if (st !== 'locked') {
+      card.onclick = () => selectLevel(lv);
+    }
+    map.appendChild(card);
+  }
+
+  // 初回レベルチェック未実施なら誘導
+  if (!S.checkDone) {
+    const notice = document.createElement('div');
+    notice.style.cssText = 'background:linear-gradient(135deg,var(--purple),#a67fd4);border-radius:var(--r);padding:14px 16px;text-align:center;box-shadow:0 4px 14px rgba(123,94,167,.3);cursor:pointer;';
+    notice.innerHTML = `<div style="font-family:'Fredoka One',cursive;font-size:1rem;color:#fff;margin-bottom:4px;">🔍 はじめにレベルチェックをしよう！</div><div style="font-size:.78rem;color:rgba(255,255,255,.85);font-weight:700;">あなたの実力に合ったレベルからスタートできます</div>`;
+    notice.onclick = startLevelCheck;
+    map.insertBefore(notice, map.firstChild);
+  }
+
+  document.getElementById('mode-sheet').style.display = 'none';
+}
+
+function selectLevel(lv) {
+  curLevel = lv;
+  const sheet = document.getElementById('mode-sheet');
+  const title = document.getElementById('mode-sheet-title');
+  title.textContent = `🎮 Level ${lv}：${LEVEL_INFO[lv].name}`;
+  sheet.style.display = 'block';
+
+  // 苦手単語数チェック
+  const weakWords = WORDS.filter(w=>w.level===lv && (S.wordScores[w.en]||0)<=2);
+  document.getElementById('weak-btn').style.display = weakWords.length >= 5 ? '' : 'none';
+
+  // スクロール
+  setTimeout(()=>sheet.scrollIntoView({behavior:'smooth',block:'nearest'}),50);
+}
+
+// ══════════════════════════════════════════════════════════════
+//  LEVEL CHECK
+// ══════════════════════════════════════════════════════════════
+function startLevelCheck() {
+  lcPhase = true; lcLevel = 1; lcResults = {};
+  showScreen('check');
+  runLcLevel();
+}
+
+function runLcLevel() {
+  const pool = WORDS.filter(w=>w.level===lcLevel);
+  lcQueue = shuffle([...pool]).slice(0,6);
+  renderLcQuestion(0, []);
+}
+
+function renderLcQuestion(idx, results) {
+  const label = document.getElementById('lc-lv-label');
+  label.textContent = `Level ${lcLevel}：${LEVEL_INFO[lcLevel].name} 確認中 (${idx+1}/6)`;
+
+  // dots
+  const dots = document.getElementById('lc-dots');
+  dots.innerHTML = '';
+  for (let i=0; i<6; i++) {
+    const d = document.createElement('div');
+    d.className = 'lc-dot' + (i<results.length ? (results[i]?' correct':' wrong') : (i===idx?' current':''));
+    d.textContent = i<results.length ? (results[i]?'○':'✗') : (i===idx?'？':'');
+    dots.appendChild(d);
+  }
+
+  const w = lcQueue[idx];
+  document.getElementById('lc-jp').textContent = w.ja;
+
+  // choices
+  const wrap = document.getElementById('lc-choices');
+  wrap.innerHTML = '';
+  document.getElementById('lc-feedback').style.display = 'none';
+
+  const others = shuffle(WORDS.filter(x=>x.en!==w.en)).slice(0,2);
+  const opts   = shuffle([w,...others]);
+  opts.forEach((o,i) => {
+    const btn = document.createElement('button');
+    btn.className = 'choice-btn';
+    btn.innerHTML = `<span class="c-lbl">${['A','B','C'][i]}</span>${o.en}`;
+    btn.onclick = () => handleLcAnswer(o.en===w.en, idx, results, w);
+    wrap.appendChild(btn);
+  });
+}
+
+function handleLcAnswer(isOk, idx, results, w) {
+  // ボタン無効化・色付け
+  document.querySelectorAll('#lc-choices .choice-btn').forEach(b=>{
+    b.disabled = true;
+    if(b.textContent.replace(/^[A-C]/,'').trim()===w.en) b.classList.add('correct');
+  });
+  if(!isOk) {
+    // 間違えたボタンにwrongクラス（すでにcorrectが付いていなければ）
+  }
+
+  const fb = document.getElementById('lc-feedback');
+  fb.style.display = 'block';
+  fb.className = 'feedback ' + (isOk?'correct':'wrong');
+  fb.textContent = isOk ? '✅ 正解！' : `❌ 正解は "${w.en}"`;
+
+  const newResults = [...results, isOk];
+
+  setTimeout(()=>{
+    if(idx+1 < 6) {
+      renderLcQuestion(idx+1, newResults);
+    } else {
+      // このレベル完了
+      const correct6 = newResults.filter(Boolean).length;
+      const pct      = Math.round(correct6/6*100);
+      lcResults[lcLevel] = pct;
+
+      if (pct < 50 || lcLevel === 6) {
+        // ここで打ち切り or 最後のレベル完了
+        finishLevelCheck();
+      } else {
+        lcLevel++;
+        setTimeout(()=>runLcLevel(), 400);
+      }
+    }
+  }, 800);
+}
+
+function finishLevelCheck() {
+  // 結果に基づきlevelStatusを設定
+  let startLevel = 1;
+  for (let lv=1; lv<=6; lv++) {
+    const pct = lcResults[lv]??0;
+    if (pct >= 90) {
+      S.levelStatus[lv] = 'cleared';
+      startLevel = Math.min(lv+1, 6);
+    } else if (pct >= 50) {
+      S.levelStatus[lv] = 'active';
+      startLevel = lv;
+      break;
+    } else {
+      S.levelStatus[lv] = 'active';
+      startLevel = lv;
+      break;
+    }
+  }
+  // startLevel より上は locked のまま
+  for (let lv=startLevel+1; lv<=6; lv++) {
+    if (S.levelStatus[lv] !== 'cleared') S.levelStatus[lv] = 'locked';
+  }
+  S.checkDone = true;
+  saveStore();
+  lcPhase = false;
+
+  // 推奨レベルをセット
+  curLevel = startLevel;
+  goHome();
+
+  // 軽い紙吹雪
+  launchConfetti(20);
+}
+
+// ══════════════════════════════════════════════════════════════
+//  SCREENS
+// ══════════════════════════════════════════════════════════════
+function showScreen(id) {
+  document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));
+  document.getElementById('sc-'+id).classList.add('active');
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function goHome() {
+  window.speechSynthesis?.cancel();
+  lcPhase = false;
+  showScreen('home');
+  renderHome();
+}
+
+// ══════════════════════════════════════════════════════════════
+//  MODE START
+// ══════════════════════════════════════════════════════════════
+const PILL_CFG = {
+  choice:    {bg:'#e0f4ff',color:'#0077aa',text:'🎯 英単語を選ぼう'},
+  spell:     {bg:'#f0ffd8',color:'#5a8000',text:'✏️ 英単語を入力しよう'},
+  listen:    {bg:'#e0fff5',color:'#007755',text:'🎧 音声を聴いて選ぼう'},
+  listspell: {bg:'#ffe8f0',color:'#aa0055',text:'🎤 音声を聴いて入力しよう'},
+  weak:      {bg:'#fff0e8',color:'#aa4400',text:'💪 苦手単語を特訓！'},
+};
+
+function startMode(m, pool) {
+  mode = m;
+  const src = pool || buildPool(m);
+  if (!src.length) { alert('出題できる単語がありません'); return; }
+  modeWordPool = src;
+  questions = shuffle([...src]).slice(0,10);
+  qi=0; correct=0; combo=0; bestCombo=0; wrongList=[]; startTime=Date.now();
+  answered=false; wordLogs=[];
+  showScreen('quiz');
+  renderQ();
+}
+
+function buildPool(m) {
+  if (m === 'weak') {
+    return WORDS.filter(w=>w.level===curLevel && (S.wordScores[w.en]||0)<=2);
+  }
+  return WORDS.filter(w=>w.level===curLevel);
+}
+
+function retryMode()  { startMode(mode, modeWordPool); }
+function retryWrong() { if(wrongList.length) startMode(mode, wrongList); }
+
+// ══════════════════════════════════════════════════════════════
+//  RENDER QUESTION
+// ══════════════════════════════════════════════════════════════
+function renderQ() {
+  answered    = false;
+  curWord     = questions[qi];
+  qStartTime  = Date.now();   // ← 1問の表示開始時刻
+  listenCount = 0;            // ← リスニング回数リセット
+  spellAttempts = 0;          // ← スペル試行回数リセット
+
+  // progress
+  document.getElementById('prog-fill').style.width = (qi/questions.length*100)+'%';
+  document.getElementById('q-badge').textContent   = (qi+1)+'/'+questions.length;
+  updateComboBar();
+
+  // pill
+  const p = PILL_CFG[mode];
+  const pill = document.getElementById('q-pill');
+  pill.style.background = p.bg; pill.style.color = p.color; pill.textContent = p.text;
+
+  const isL  = mode==='listen'||mode==='listspell';
+  const isSp = mode==='spell' ||mode==='listspell';
+
+  document.getElementById('q-jp').textContent   = isL ? '❓　？？？　❓' : curWord.ja;
+  document.getElementById('q-hint').textContent = isL ? curWord.ja+'を英語で' : '';
+
+  const lb = document.getElementById('listen-btn');
+  lb.style.display = isL ? 'inline-flex' : 'none';
+  lb.classList.remove('speaking');
+
+  document.getElementById('feedback').style.display    = 'none';
+  document.getElementById('example-box').style.display = 'none';
+  document.getElementById('next-btn').style.display    = 'none';
+  document.getElementById('choices-wrap').style.display = isSp ? 'none' : 'flex';
+  document.getElementById('spell-wrap').style.display   = isSp ? 'flex' : 'none';
+
+  if (!isSp) {
+    renderChoices();
+  } else {
+    const inp = document.getElementById('spell-input');
+    inp.value=''; inp.className='spell-input'; inp.disabled=false;
+    setTimeout(()=>inp.focus(), 150);
+  }
+  // リスニングモードは自動再生せず、ボタンを目立たせる
+  // （ブラウザの自動再生ポリシーでブロックされるため）
+  if (isL) {
+    const lb = document.getElementById('listen-btn');
+    if (lb) {
+      lb.style.animation = 'none';
+      setTimeout(() => { lb.style.animation = ''; lb.classList.add('pulse-hint'); }, 100);
+      setTimeout(() => { lb.classList.remove('pulse-hint'); }, 1600);
+    }
+  }
+}
+
+function renderChoices() {
+  const wrap = document.getElementById('choices-wrap');
+  wrap.innerHTML = '';
+  const others = shuffle(WORDS.filter(w=>w.en!==curWord.en)).slice(0,2);
+  const opts   = shuffle([curWord,...others]);
+  opts.forEach((w,i)=>{
+    const btn = document.createElement('button');
+    btn.className = 'choice-btn';
+    btn.innerHTML = `<span class="c-lbl">${['A','B','C'][i]}</span>${w.en}`;
+    btn.onclick = ()=>checkChoice(w,btn);
+    wrap.appendChild(btn);
+  });
+}
+
+// ══════════════════════════════════════════════════════════════
+//  SPEECH
+// ══════════════════════════════════════════════════════════════
+function speakWord(word) {
+  if (!window.speechSynthesis) {
+    alert('このブラウザは音声読み上げに対応していません');
+    return;
+  }
+  listenCount++;
+  const target = word || (curWord && curWord.en);
+  if (!target) return;
+
+  const lb = document.getElementById('listen-btn');
+  if (lb) lb.classList.add('speaking');
+
+  // cancel()直後にspeak()するとブラウザによって無音になるため少し待つ
+  window.speechSynthesis.cancel();
+  setTimeout(() => {
+    const utt   = new SpeechSynthesisUtterance(target);
+    utt.lang    = 'en-US';
+    utt.rate    = 0.85;
+    utt.volume  = 1.0;
+    utt.onend   = () => { if (lb) lb.classList.remove('speaking'); };
+    utt.onerror = (e) => {
+      console.warn('Speech error:', e.error);
+      if (lb) lb.classList.remove('speaking');
+    };
+    window.speechSynthesis.speak(utt);
+  }, 100);
+}
+
+// ══════════════════════════════════════════════════════════════
+//  ANSWER CHECK
+// ══════════════════════════════════════════════════════════════
+function checkChoice(w, btn) {
+  if (answered) return;
+  answered = true;
+  const ok = w.en === curWord.en;
+  document.querySelectorAll('#choices-wrap .choice-btn').forEach(b=>{
+    b.disabled = true;
+    if (b.textContent.replace(/^[A-C]/,'').trim()===curWord.en) b.classList.add('correct');
+  });
+  if (!ok) btn.classList.add('wrong');
+  handleResult(ok);
+}
+
+function checkSpell() {
+  if (answered) return;
+  const inp = document.getElementById('spell-input');
+  const val = inp.value.trim().toLowerCase();
+  if (!val) return;
+  spellAttempts++;                                  // ← 試行回数カウント
+  answered = true;
+  const ok  = val === curWord.en.toLowerCase();
+  inp.disabled = true;
+  inp.classList.add(ok ? 'correct' : 'wrong');
+  handleResult(ok);
+}
+
+document.addEventListener('keydown', e=>{
+  if (e.key==='Enter') {
+    const sw = document.getElementById('spell-wrap');
+    const nb = document.getElementById('next-btn');
+    if (sw.style.display!=='none' && !answered) checkSpell();
+    else if (nb.style.display!=='none') nextQ();
+  }
+});
+
+// ══════════════════════════════════════════════════════════════
+//  HANDLE RESULT
+// ══════════════════════════════════════════════════════════════
+function handleResult(ok) {
+  const responseMs = Date.now() - qStartTime;      // ← 回答時間（ms）
+
+  // 1問ログを記録
+  wordLogs.push({
+    qIndex:      qi,
+    en:          curWord.en,
+    ja:          curWord.ja,
+    level:       curWord.level,
+    correct:     ok,
+    responseMs,
+    slowFlag:    responseMs > 8000,                // 8秒超は「迷い」フラグ
+    listenCount: listenCount,
+    spellAttempts: (mode==='spell'||mode==='listspell'||mode==='weak') ? spellAttempts : undefined,
+  });
+
+  // スコア更新
+  const sc = S.wordScores[curWord.en]||0;
+  S.wordScores[curWord.en] = ok ? Math.min(sc+1,10) : Math.max(sc-2,0);
+
+  const fb = document.getElementById('feedback');
+  fb.style.display = 'block';
+
+  if (ok) {
+    correct++; combo++;
+    if (combo > bestCombo) bestCombo = combo;
+    S.stats.totalCorrect++;
+    fb.className  = 'feedback correct';
+    fb.innerHTML  = comboMsg(combo);
+    saveStore();
+
+    // 例文表示（正解時のみ）
+    if (curWord.example_en) {
+      const eb = document.getElementById('example-box');
+      const highlighted = curWord.example_en.replace(
+        new RegExp(`\\b${curWord.en}\\b`,'gi'),
+        m=>`<mark>${m}</mark>`
+      );
+      eb.innerHTML = `<div class="example-en">${highlighted}</div><div class="example-ja">${curWord.example_ja||''}</div>`;
+      eb.style.display = 'block';
+    }
+  } else {
+    combo = 0;
+    wrongList.push(curWord);
+    fb.className = 'feedback wrong';
+    fb.innerHTML = `❌ 正解は <strong>${curWord.en}</strong>（${curWord.ja}）`;
+  }
+
+  updateComboBar();
+  document.getElementById('next-btn').style.display = 'block';
+
+  // choice / listen は1.3秒後に自動進行
+  if (mode==='choice'||mode==='listen') {
+    setTimeout(()=>{
+      if (document.getElementById('sc-quiz').classList.contains('active')) nextQ();
+    }, 1300);
+  }
+}
+
+function comboMsg(c) {
+  if (c>=7) return `🔥🔥🔥 ${c}コンボ！！ 無敵！！`;
+  if (c>=5) return `🔥🔥 ${c}コンボ！ めちゃすごい！`;
+  if (c>=3) return `⚡ ${c}コンボ！ いい調子！`;
+  return '✅ 正解！ やったね！';
+}
+
+function updateComboBar() {
+  const bar = document.getElementById('combo-bar');
+  const l   = document.getElementById('combo-l');
+  const r   = document.getElementById('combo-r');
+  if (combo>=3) {
+    bar.className='combo-bar hot';
+    l.textContent='🔥 コンボ中！';
+    r.innerHTML='🔥'.repeat(Math.min(combo,5))+' '+combo;
+  } else {
+    bar.className='combo-bar';
+    l.textContent='コンボ';
+    r.textContent=combo;
+  }
+}
+
+// ══════════════════════════════════════════════════════════════
+//  NEXT / RESULT
+// ══════════════════════════════════════════════════════════════
+function nextQ() {
+  qi++;
+  if (qi>=questions.length) showResult();
+  else renderQ();
+}
+
+function showResult() {
+  window.speechSynthesis?.cancel();
+  if (bestCombo > S.stats.bestCombo) { S.stats.bestCombo = bestCombo; }
+  S.stats.totalSessions++;
+  saveStore();
+
+  const acc     = Math.round(correct/questions.length*100);
+  const elapsed = Math.round((Date.now()-startTime)/1000);
+
+  // ── セッションログ保存 ──
+  saveSessionLog({
+    id:        `${new Date().toISOString()}_lv${curLevel}_${mode}`,
+    timestamp: new Date().toISOString(),
+    level:     curLevel,
+    mode,
+    score:     correct,
+    total:     questions.length,
+    accuracy:  acc,
+    elapsedSec: elapsed,
+    bestCombo,
+    words:     wordLogs,
+  });
+
+  // ── 解放判定（spell/listspell のみ）──
+  let unlocked = null;
+  if (mode==='spell'||mode==='listspell') {
+    const key = mode;
+    if (!S.recentSessions[key][curLevel]) S.recentSessions[key][curLevel]=[];
+    S.recentSessions[key][curLevel].push(acc);
+    S.recentSessions[key][curLevel] = S.recentSessions[key][curLevel].slice(-UNLOCK_SESSIONS);
+    saveStore();
+    unlocked = checkUnlock(curLevel);
+  }
+
+  // UI
+  document.getElementById('rs-acc').textContent   = acc+'%';
+  document.getElementById('rs-combo').textContent = bestCombo;
+  document.getElementById('rs-time').textContent  = elapsed+'s';
+  document.getElementById('res-score').textContent= correct+'/'+questions.length;
+
+  const grades = [[100,'🏆','パーフェクト！！完璧！'],[80,'🌟','すばらしい！'],[60,'👍','合格！よくがんばった！'],[40,'📚','もう一息！'],[0,'💪','練習あるのみ！']];
+  const [,emoji,grade] = grades.find(([t])=>acc>=t);
+  document.getElementById('res-emoji').textContent = emoji;
+  document.getElementById('res-grade').textContent = grade;
+
+  // 解放バナー
+  if (unlocked) {
+    const banner = document.getElementById('unlock-banner');
+    banner.style.display='block';
+    document.getElementById('unlock-title').textContent = `Level ${unlocked} 解放！🎊`;
+    document.getElementById('unlock-sub').textContent   = `${LEVEL_INFO[unlocked].name} の単語が解禁されました！`;
+    launchConfetti(80);
+  } else {
+    document.getElementById('unlock-banner').style.display='none';
+  }
+
+  // セッション進捗（spell/listspell のみ）
+  if ((mode==='spell'||mode==='listspell') && !unlocked && S.levelStatus[curLevel]!=='cleared') {
+    renderSessionProg();
+  } else {
+    document.getElementById('session-prog').style.display='none';
+  }
+
+  // wrong list
+  if (wrongList.length) {
+    document.getElementById('wrong-list').innerHTML = wrongList.map(w=>
+      `<div class="wrong-item"><span class="wi-en">${w.en}</span><span class="wi-ja">${w.ja}</span></div>`
+    ).join('');
+    document.getElementById('wrong-card').style.display='block';
+    document.getElementById('btn-wr').style.display='block';
+  } else {
+    document.getElementById('wrong-card').style.display='none';
+    document.getElementById('btn-wr').style.display='none';
+  }
+
+  if (acc>=80) launchConfetti(50);
+  showScreen('result');
+}
+
+// ══════════════════════════════════════════════════════════════
+//  LOG — セッション保存・日次サマリー
+//  ※ 将来クラウド化する場合は saveSessionLog() だけ差し替える
+// ══════════════════════════════════════════════════════════════
+const LOG_KEY      = 'tangostar_logs_v1';
+const DAILY_KEY    = 'tangostar_daily_v1';
+const MAX_SESSIONS = 500;   // ローカルに保持する最大セッション数
+
+/**
+ * セッションログをlocalStorageに追加保存する。
+ * 将来クラウド化する場合はこの関数の中身だけ変える。
+ *
+ * @param {Object} log - セッションログオブジェクト
+ */
+function saveSessionLog(log) {
+  try {
+    // ── セッションログ追記 ──
+    let logs = [];
+    try { logs = JSON.parse(localStorage.getItem(LOG_KEY)||'[]'); } catch(e){}
+    logs.push(log);
+    // 上限を超えたら古い順に削除
+    if (logs.length > MAX_SESSIONS) logs = logs.slice(-MAX_SESSIONS);
+    localStorage.setItem(LOG_KEY, JSON.stringify(logs));
+
+    // ── 日次サマリー更新 ──
+    updateDailySummary(log);
+  } catch(e) {
+    console.warn('saveSessionLog error:', e);
+  }
+}
+
+/**
+ * 日次サマリーを更新する。
+ */
+function updateDailySummary(log) {
+  try {
+    const today = log.timestamp.slice(0, 10); // "YYYY-MM-DD"
+    let daily   = {};
+    try { daily = JSON.parse(localStorage.getItem(DAILY_KEY)||'{}'); } catch(e){}
+
+    if (!daily[today]) {
+      daily[today] = {
+        date:         today,
+        sessions:     0,
+        correct:      0,
+        total:        0,
+        elapsedSec:   0,
+        modesUsed:    [],
+        levelsPlayed: [],
+        slowWords:    [],   // responseMs > 8000 だった単語
+        missWords:    [],   // 不正解だった単語
+      };
+    }
+
+    const d = daily[today];
+    d.sessions++;
+    d.correct    += log.score;
+    d.total      += log.total;
+    d.elapsedSec += log.elapsedSec;
+
+    if (!d.modesUsed.includes(log.mode))       d.modesUsed.push(log.mode);
+    if (!d.levelsPlayed.includes(log.level))   d.levelsPlayed.push(log.level);
+
+    // 1問ログから「迷い単語」「ミス単語」を抽出
+    for (const w of (log.words||[])) {
+      if (w.slowFlag && !d.slowWords.includes(w.en)) d.slowWords.push(w.en);
+      if (!w.correct && !d.missWords.includes(w.en)) d.missWords.push(w.en);
+    }
+
+    localStorage.setItem(DAILY_KEY, JSON.stringify(daily));
+  } catch(e) {
+    console.warn('updateDailySummary error:', e);
+  }
+}
+
+/**
+ * デバッグ用：コンソールでログを確認できる。
+ * 将来の管理画面実装時はこれを参照する。
+ *
+ * 使い方（ブラウザのコンソールで実行）:
+ *   showLogs()       → 全セッションログ
+ *   showDaily()      → 日次サマリー
+ *   exportLogs()     → JSON文字列をコンソール出力（クラウド移行時に使う）
+ */
+function showLogs() {
+  try {
+    const logs = JSON.parse(localStorage.getItem(LOG_KEY)||'[]');
+    console.table(logs.map(l=>({
+      日時: l.timestamp.replace('T',' ').slice(0,19),
+      Lv: l.level, モード: l.mode,
+      正解: `${l.score}/${l.total}`, 正答率: l.accuracy+'%',
+      時間: l.elapsedSec+'s', コンボ: l.bestCombo,
+    })));
+    return logs;
+  } catch(e) { console.error(e); }
+}
+
+function showDaily() {
+  try {
+    const daily = JSON.parse(localStorage.getItem(DAILY_KEY)||'{}');
+    Object.values(daily).forEach(d=>{
+      console.group(`📅 ${d.date}`);
+      console.log(`セッション数: ${d.sessions} | 正解: ${d.correct}/${d.total} | 学習時間: ${d.elapsedSec}秒`);
+      console.log(`モード: ${d.modesUsed.join(',')} | レベル: ${d.levelsPlayed.join(',')}`);
+      if (d.missWords.length)  console.log(`❌ ミス単語: ${d.missWords.join(', ')}`);
+      if (d.slowWords.length)  console.log(`⏱ 迷い単語: ${d.slowWords.join(', ')}`);
+      console.groupEnd();
+    });
+    return daily;
+  } catch(e) { console.error(e); }
+}
+
+function exportLogs() {
+  const logs  = localStorage.getItem(LOG_KEY)||'[]';
+  const daily = localStorage.getItem(DAILY_KEY)||'{}';
+  const out   = JSON.stringify({sessions:JSON.parse(logs), daily:JSON.parse(daily)}, null, 2);
+  console.log(out);
+  return out;
+}
+
+// ══════════════════════════════════════════════════════════════
+//  UNLOCK LOGIC
+// ══════════════════════════════════════════════════════════════
+function checkUnlock(lv) {
+  if (lv >= 6) return null;
+  if (S.levelStatus[lv+1] !== 'locked' && S.levelStatus[lv+1] !== 'active') return null;
+
+  const spellSess    = S.recentSessions.spell[lv]    || [];
+  const listspellSess= S.recentSessions.listspell[lv]|| [];
+
+  const spellOk    = spellSess.length>=UNLOCK_SESSIONS    && spellSess.slice(-UNLOCK_SESSIONS).every(s=>s>=UNLOCK_THRESHOLD);
+  const listSpellOk= listspellSess.length>=UNLOCK_SESSIONS && listspellSess.slice(-UNLOCK_SESSIONS).every(s=>s>=UNLOCK_THRESHOLD);
+
+  if (spellOk && listSpellOk) {
+    S.levelStatus[lv]   = 'cleared';
+    S.levelStatus[lv+1] = 'active';
+    saveStore();
+    return lv+1;
+  }
+  return null;
+}
+
+function renderSessionProg() {
+  const sp = document.getElementById('session-prog');
+  sp.style.display='block';
+
+  const rows = document.getElementById('sp-rows');
+  rows.innerHTML='';
+
+  const modeLabels = {spell:'スペルテスト', listspell:'聴いてスペル'};
+  let allDone = true;
+
+  for (const [m, label] of Object.entries(modeLabels)) {
+    const sess = (S.recentSessions[m][curLevel]||[]).slice(-UNLOCK_SESSIONS);
+    const div  = document.createElement('div');
+    div.className='sp-row';
+
+    let dotsHtml='';
+    for (let i=0; i<UNLOCK_SESSIONS; i++) {
+      const val = sess[sess.length-UNLOCK_SESSIONS+i];
+      if (val===undefined) { dotsHtml+=`<div class="sp-dot empty">-</div>`; allDone=false; }
+      else if (val>=UNLOCK_THRESHOLD){ dotsHtml+=`<div class="sp-dot pass">✓</div>`; }
+      else { dotsHtml+=`<div class="sp-dot fail">✗</div>`; allDone=false; }
+    }
+    div.innerHTML=`<div class="sp-mode">${label}</div><div class="sp-dots">${dotsHtml}</div>`;
+    rows.appendChild(div);
+  }
+
+  document.getElementById('sp-need').textContent =
+    `両モードで${UNLOCK_SESSIONS}回連続${UNLOCK_THRESHOLD}%以上でLevel ${curLevel+1}が解放！`;
+}
+
+// ══════════════════════════════════════════════════════════════
+//  CONFETTI
+// ══════════════════════════════════════════════════════════════
+function launchConfetti(n=60) {
+  const colors=['#ffd93d','#ff6b35','#06d6a0','#4cc9f0','#ff8fab','#c8f04a','#a29bfe','#ff4757'];
+  for (let i=0; i<n; i++) {
+    const el   = document.createElement('div');
+    el.className='confetti-p';
+    const size = 6+Math.random()*10;
+    el.style.cssText=`
+      left:${Math.random()*100}vw;top:-12px;
+      width:${size}px;height:${size}px;
+      background:${colors[Math.floor(Math.random()*colors.length)]};
+      border-radius:${Math.random()>.5?'50%':'3px'};
+      animation-duration:${1.6+Math.random()*2.2}s;
+      animation-delay:${Math.random()*.9}s;
+    `;
+    document.body.appendChild(el);
+    el.addEventListener('animationend',()=>el.remove());
+  }
+}
+
+// ══════════════════════════════════════════════════════════════
+//  UTILS
+// ══════════════════════════════════════════════════════════════
+function shuffle(a) {
+  for (let i=a.length-1; i>0; i--) {
+    const j=Math.floor(Math.random()*(i+1));
+    [a[i],a[j]]=[a[j],a[i]];
+  }
+  return a;
+}
+</script>
+</body>
+</html>
